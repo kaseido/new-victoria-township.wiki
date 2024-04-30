@@ -1,3 +1,3 @@
 # [Locations](https://github.com/kaseido/new-victoria-township/wiki/Locations)
-Residents
-History
+# [Residents](https://github.com/kaseido/new-victoria-township/wiki/Residents)
+# History
