@@ -10,3 +10,5 @@
 ### The Japanese Embassy
 ### [name] Academy of Dance
 ### [name] Gallery of Fine Arts
+### The Curiosity Club
+### The [name] Club
