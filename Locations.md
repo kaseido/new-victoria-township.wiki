@@ -6,3 +6,5 @@
 # Township
 ### [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
 ### [The Continental ](https://github.com/kaseido/new-victoria-township/wiki/The-Continental)
+### Town Hall
+### The Japanese Embassy
