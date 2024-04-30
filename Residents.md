@@ -1,6 +1,6 @@
 ### G. Aeon
 ### Aviv Shepard
-### Cassiopeia Quandry
+### [Cassiopeia Quandry](https://github.com/kaseido/new-victoria-township/wiki/Cassiopeia-Quandry)
 ### Parthenope Frost
 ### Dr. Kaswar Singh
 ### Maj. The Honourable E.V.L. Mainwaring
