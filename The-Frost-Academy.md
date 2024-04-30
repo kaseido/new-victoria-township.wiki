@@ -6,5 +6,5 @@ Its mission is to
 ## Faculty and Staff
 ### Miss Pathenope Frost
 Headmistress
-### Professor Cassiopeia Quandry
+### [Professor Cassiopeia Quandry](https://github.com/kaseido/new-victoria-township/wiki/Cassiopeia-Quandry)
 Lecturing in Astronomy and Egyptology
