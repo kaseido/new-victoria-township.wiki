@@ -1,7 +1,10 @@
 # Industrial Quarter
 ### G. Aeon
 ### The Dreadnought
-
+### Stables
+### [whorehouse]
+### [Aviv's shop]
+### Power Station
 
 # Township
 ### [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
