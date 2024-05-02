@@ -5,6 +5,7 @@
 ### [whorehouse]
 ### [Aviv's shop]
 ### Power Station
+### Madame Eupehmia, Psychic
 
 # Township
 ### [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
