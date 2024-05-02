@@ -10,7 +10,6 @@
 ### The Japanese Embassy
 ### The Cavendish Club
 ### The Curiosity Club
-### [name] Bookshop
 ### [name] Restaurant
 ### [Folkore] Square
 ### Stables
