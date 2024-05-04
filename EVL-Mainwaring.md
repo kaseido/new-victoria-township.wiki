@@ -1,0 +1,3 @@
+Maj (Ret’d) E.V.L. (Victor) Mainwaring is the younger son of Viscount Lonsdale. Maj. Mainwaring served with distinction in The Royal Sussex Regiment (The Iron Regiment). Emotionally and physically scarred by the Regiment’s disastrous Nile Expedition, which arrived too late to prevent a massacre of the British garrison in Khartoum. Major Mainwaring was injured during the massacre of the British garrison in Khartoum.  Despite being fitted with a brass Dynamic Ocular Prosthesis Enhancement, he was mustered out as disabled. 
+
+Major Mainwaring teaches Physical Education and Deportment at the Frost Academy. 
