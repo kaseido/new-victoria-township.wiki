@@ -2,6 +2,6 @@
 ### Aviv Shepard
 ### [Cassiopeia Quandry](https://github.com/kaseido/new-victoria-township/wiki/Cassiopeia-Quandry)
 ### Miss Perspicacity Frost
-### Dr. Kaswar Singh
+### [Dr. Kaswar Singh](https://github.com/kaseido/new-victoria-township/wiki/Kaswar-Singh)
 ### Maj. The Honourable E.V.L. Mainwaring
 ### Lady Mikawa Tatsu
