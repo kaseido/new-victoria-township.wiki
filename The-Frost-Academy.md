@@ -7,6 +7,6 @@ Its mission is to
 ### Miss Perspicacity Frost
 Headmistress
 ### [Professor Cassiopeia Quandry](https://github.com/kaseido/new-victoria-township/wiki/Cassiopeia-Quandry)
-### Maj. (Ret'd) The Honourable E.V.L. Mainwaring
-### Lady Mikawa Tatsu
-### Dr. Kaswar Singh
+### [Maj. (Ret'd) The Honourable E.V.L. Mainwaring](https://github.com/kaseido/new-victoria-township/wiki/EVL-Mainwaring)
+### [Lady Mikawa Tatsu](https://github.com/kaseido/new-victoria-township/wiki/Lady-Tatsu)
+### [Dr. Kaswar Singh](https://github.com/kaseido/new-victoria-township/wiki/Kaswar-Singh)
