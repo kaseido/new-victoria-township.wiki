@@ -7,7 +7,6 @@ Its mission is to
 ### Miss Perspicacity Frost
 Headmistress
 ### [Professor Cassiopeia Quandry](https://github.com/kaseido/new-victoria-township/wiki/Cassiopeia-Quandry)
-Lecturing in Astronomy and Egyptology
 ### Maj. (Ret'd) The Honourable E.V.L. Mainwaring
 ### Lady Mikawa Tatsu
 ### Dr. Kaswar Singh
