@@ -2,7 +2,7 @@
 ### G. Aeon
 ### The Dreadnought
 ### Stables
-### [whorehouse]
+### [brothel]
 ### [Aviv's shop]
 ### Power Station
 ### Madame Eupehmia, Psychic
