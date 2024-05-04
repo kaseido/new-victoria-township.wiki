@@ -1,0 +1,1 @@
+Dr. Kaswar Singh is a former army surgeon, now a leading researcher into reanimation and synthetic life. He maintains a laboratory for his research in the [NAME] Asylum, and is a lecturer in Extraordinary Science at the Frost Academy. 
