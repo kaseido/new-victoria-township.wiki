@@ -14,7 +14,9 @@
 ### The Japanese Embassy
 ### The Cavendish Club
 ### The Curiosity Club
-### [name] Restaurant
 ### [Folkore] Square
-### Stables
+### The [name] Theatre
+### The [name] Gallery of Fine Art
+### The [name] School of Ballet
+
 
