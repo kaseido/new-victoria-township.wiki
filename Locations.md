@@ -15,7 +15,7 @@
 ### [name] Asylum [take something from the Cthulhu Mythos, not Arkham] 
 ### The Cavendish Club
 ### The Curiosity Club
-### [Sibyl] Square
+### Sibyl Square
 ### The [name] Theatre
 ### The [name] Gallery of Fine Art
 ### The [name] School of Ballet
