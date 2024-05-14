@@ -17,7 +17,7 @@
 ### The Curiosity Club
 ### Sibyl Square
 ### The [name] Theatre
-### The [name] Gallery of Fine Art
+### The Mikawa Gallery of Fine Art
 ### The [name] School of Ballet
 
 
