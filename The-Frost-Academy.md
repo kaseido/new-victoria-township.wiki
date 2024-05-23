@@ -34,6 +34,8 @@ However, we have much more wide-ranging offerings, including:
 
 Applications for positions on the faculty and with the student body are available from the Job Board in the Orientation Building, and on the website. 
 
+## [Student Handbook](https://github.com/kaseido/new-victoria-township/wiki/Student-Handbook)
+
 
 ## Faculty and Staff
 ### [Miss Perspicacity Frost](https://github.com/kaseido/new-victoria-township/wiki/Perspicacity-Frost)
