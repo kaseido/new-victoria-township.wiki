@@ -1,6 +1,6 @@
 # Ada Tyrell
 
-Save the "miss" for someone who wears skirts and doesn't work for a living.
+Save the "miss" for someone who doesn't work for a living.
 
 In addition to being a gifted inventor of various devices, for propulsion, communication, and otherwise, Ada apparently has means of acquiring goods from - to put it bluntly, other times and places. Some are available in her shop for a pittance, some grace her private quarters, and some are dumped on the street, creating a public hazard and occasionally vaporising small dogs and random passers-by. 
 
