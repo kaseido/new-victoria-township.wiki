@@ -48,5 +48,3 @@ GM-run events are application-only. Members of the community whose applications 
 ## Media and Communications Channels
 
 We encourage roleplay on the Discord RP channels (and use of the website for IC journals, letters home, and other writings). 
-
-We maintain a Flickr group: please feel free to submit your photos to the group. We ask, but do not require, that you tag photos with our SLURL: examples are available on the Moderators' photos. 
