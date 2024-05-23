@@ -10,7 +10,7 @@ To ensure compliance with the Linden Lab TOS and applicable law, all avatars mus
 
 The Frost Academy curriculum is built around real courses, both inworld and via the website, with a core curriculum required for graduation and a range of electives. Student course process is tracked in dossiers available to individual students on the website or in the Administration Building. 
 
-## Curriculum
+# Curriculum
 
 The curriculum includes the traditional finishing school elements:
 
@@ -30,14 +30,14 @@ However, we have much more wide-ranging offerings, including:
 - Ladylike Combat (this does _not_ include Major Mainwaring's practicum on the Maxim Gun!)
 - Applied Intelligencer Arts (alumnae have considerably more options than Her Majesty's Service: we facilitate discreet contacts with a range of private employers)
 
-## Applications
+# Applications
 
 Applications for positions on the faculty and with the student body are available from the Job Board in the Orientation Building, and on the website. 
 
-## [Student Handbook](https://github.com/kaseido/new-victoria-township/wiki/Student-Handbook)
+# [Student Handbook](https://github.com/kaseido/new-victoria-township/wiki/Student-Handbook)
 
 
-## Faculty and Staff
+# Faculty and Staff
 ### [Miss Perspicacity Frost](https://github.com/kaseido/new-victoria-township/wiki/Perspicacity-Frost)
 
 Headmistress
