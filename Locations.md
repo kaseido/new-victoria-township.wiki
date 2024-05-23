@@ -9,7 +9,7 @@
 
 # Township
 ### [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
-### Blackwood's Hotel (https://github.com/kaseido/new-victoria-township/wiki/The-Continental)
+### Blackwood's Hotel
 ### Gravesend Asylum
 ### The Cavendish Club
 ### The Curiosity Club
