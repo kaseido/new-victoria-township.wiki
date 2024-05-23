@@ -25,6 +25,14 @@ While it is generally recognized that the Isles' black sand beaches are the resu
 
 New Victoria Township is newly-opened: by definition, all its residents have come from elsewhere, and there are few if any pre-existing relationships among residents. 
 
+## Sootyside
+
+Dreadnought Road separates the Township _proper_ from the workers' quarter. While some of its residents claim to be "inventors" or "technologists," they all have either dirty fingernails or unmentionable diseases.
+
+Sootyside is a hotbed of lawlessness and revolutionary settlement. It is even rumored that their neighborhood pub is named after a legendary destroyer of honest gentlemen's property! Imagine! 
+
+However, the various enterprises there _are_ in need of labor, of both the horizontal and vertical sorts. Applications are available inworld and in the Orientation Building (though out of the view of those of a more delicate nature). 
+
 ## [Roleplay](https://github.com/kaseido/new-victoria-township/wiki/Roleplay)
 
 ## Technology
