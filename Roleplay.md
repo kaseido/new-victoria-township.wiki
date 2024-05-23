@@ -20,7 +20,7 @@ Majors include:
 - Steampunk Literature, Arts, and Crafts
 - Charity and Advocacy (orphans and members of the lower orders will be provided, no need to supply your own)
 - Ladylike Combat (this does _not_ include Major Mainwaring's practicum on the Maxim Gun!)
-- Applied Intelligencer Arts
+- Applied Intelligencer Arts (alumnae have considerably more options than Her Majesty's Service: we facilitate discreet contacts with a range of private employers)
 
 ## Open RP
 
