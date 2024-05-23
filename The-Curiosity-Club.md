@@ -1,6 +1,6 @@
 A members-only home away from home for women of distinction in the fields of science and exploration. 
 
-Membership applications are available from a receptacle by the front door. Completed applications and supporting documentation should be submitted by post to [xxx] or via the website. 
+Membership applications and supporting documentation should be submitted via the Job Board in the Orientation Building or through the website. 
 
 The Club does frequently host public events, including lectures and receptions for visiting women of intellectual note. 
 
