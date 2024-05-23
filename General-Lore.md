@@ -50,13 +50,23 @@ Majors include:
 
 ### Open RP
 
-Generally, anything that might take place in a Victorian Steampunk colony town is fine. Day-to-day interactions are strongly encouraged. Subject to lore guidelines (and the LL TOS, the New Victoria Township TOS, and a modicum of sense), anything goes. 
+As always, all speech and actions must not violate the Linden Lab TOS, the New Victoria Township TOS, or expectations of decent human behavior. In order to ensure safety and fun, the Moderators freely swing the banhammer, particularly against errant visitors. 
+
+Generally, anything that might take place in a Victorian Steampunk colony town is fine. Day-to-day interactions are strongly encouraged. 
+
+Public behavior _must_ conform to Victorian manners, customs, and expectations. Private behavior stays private. 
 
 Non-residents are enthusiastically welcomed to join in IC open RP in public venues: come in character, or pick up a top hat and wing it. 
 
 ### GM-Run Events
 
 GM-run events are application-only. Members of the community whose applications have previously been accepted are welcome to submit only a short note detailing the desired nature of their participation in an event. 
+
+### Media and Communications Channels
+
+We encourage roleplay on the Discord RP channels (and use of the website for IC journals, letters home, and other writings). 
+
+We maintain a Flickr group: please feel free to submit your photos to the group. We ask, but do not require, that you tag photos with our SLURL: examples are available on the Moderators' photos. 
 
 ## Technology
 (No good defining limits yet. Steam or retro-future versions of contemporary tech probably ok, actual post-dieselpunk technology not. Need to clarify)
