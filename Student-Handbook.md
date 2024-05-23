@@ -1,6 +1,6 @@
 # The Course of Study
 
-The course of study at the Frost Academy involves completion of [x number of courses], including the requirements for General Education and one Major.
+The course of study at the Frost Academy involves completion of [x number of courses], including the requirements for General Education and one Major. Students are free to take as many elective courses as they choose. 
 
 ## General Education
 
@@ -25,7 +25,7 @@ All students are required to complete the requirements for at least one Major. T
 ### Extraordinary Science and Engineering
 ### Sports and Leisure Pursuits
 
-Students are free to take as many elective courses as they choose. 
+
 
 ## Graduation
 
