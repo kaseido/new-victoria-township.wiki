@@ -1,6 +1,8 @@
-Founded in 1889 by Miss Perspicacity Frost, The Frost Academy for Young Ladies is simply the finest scientific and cultural educational facility for young ladies in the Empire. 
 
-Its mission is to 
+
+## Applications
+
+Applications for positions on the faculty and with the student body are available from the Job Board in the Orientation Building, and on the website. 
 
 
 ## Faculty and Staff
