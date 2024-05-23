@@ -12,7 +12,7 @@
 ### [The Dysart Hotel](https://github.com/kaseido/new-victoria-township/wiki/The-Dysart-Hotel)
 ### Gravesend Asylum
 ### The Cavendish Club
-### The Curiosity Club
+### [The Curiosity Club](https://github.com/kaseido/new-victoria-township/wiki/The-Curiosity-Club)
 ### Enoch's Hammer Brewpub
 ### Ravenwood Inn
 ### The Mikawa Gallery of Fine Art
