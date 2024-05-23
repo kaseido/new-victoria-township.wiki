@@ -1,4 +1,6 @@
 # Lore That Is General
+## Technology
+(No good defining limits yet. Steam or retro-future versions of contemporary tech probably ok, actual post-dieselpunk technology not. Need to clarify)
 ## Time Travel and Parallel Universes
 The Temporal Prime Directive is _strictly_ enforced (OOC rule)
 ## Space Travel
