@@ -22,6 +22,9 @@ All students are required to complete the requirements for at least one Major. T
 ### Social Graces
 ### The Humanities (Arts, Literature, and History)
 ### Applied Intelligencer Arts
+
+(strictly by invitation from the Headmistress, and only after exemplary completion of Fundamentals of Ladylike Combat)
+
 ### Extraordinary Science and Engineering
 ### Sports and Leisure Pursuits
 
@@ -50,6 +53,12 @@ Uniform modifications are prohibited, unless written permission has been obtaine
 
 ### Duels
 Duels past first blood are strictly prohibited. Violators will be expelled (that is, violators _causing_ grievous injury or death: victims will have more pressing concerns).
+
+### Secret Societies
+
+We have no knowledge of such things, and strictly prohibit them.
+
+Proof of membership is required for graduation in the Major in Applied Intelligencer Arts. 
 
 ## Infractions and Punishments
 A chart of infractions and their respective punishments will be posted within the Academy and on the website. The chart is absolutely _not_ to be used for "bingo," or as any sort of challenge.  
