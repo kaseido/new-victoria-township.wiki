@@ -1,1 +1,5 @@
 Sir Clarence Edward Grantham, KCB, Governor-General of the Kasiopeia Isles and acting Lord Mayor of New Victoria Township
+
+Sir Clarence is well aware that the Crown he represents is far away and only passing concerned with the fate of his town, whilst certain other forces are rather closer to hand. As a result, he is quite content to take tea with Miss Frost thrice a week, ensure that she is content, and otherwise spend his time whoring, riding, and drinking. A good life, and truly, who appreciates being ordered around by a colonial governor.
+
+Available for ribbon-cutting, speechifying, and glorifying events with his presence. A small gratuity would not go amiss, thank you very much. 
