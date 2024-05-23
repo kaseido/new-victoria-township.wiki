@@ -1,6 +1,8 @@
-## The Course of Study
+# The Course of Study
 
-The course of study at the Frost Academy involves completion of [x number of courses], of which the following are required of all students:
+The course of study at the Frost Academy involves completion of [x number of courses], including the requirements for General Education and one Major.
+
+## General Education
 
 ### Etiquette I: General Etiquette
 ### One Intermediate or Advanced course in the Etiquette Department
@@ -13,6 +15,8 @@ The course of study at the Frost Academy involves completion of [x number of cou
 
 (for those distressed by this requirement, please note that Languor and Fainting has been approved for credit)
 ### One intermediate or advanced course in a field outside one's major
+
+## Majors
 
 All students are required to complete the requirements for at least one Major. These include:
 ### Social Graces
