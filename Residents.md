@@ -1,6 +1,6 @@
 ### G. Aeon
 ### Aviv Shepard
-### Vivienne Ravenwood
+### [Vivienne Ravenwood](https://github.com/kaseido/new-victoria-township/wiki/Vivienne-Ravenwood)
 ### [Countess Dysart](https://github.com/kaseido/new-victoria-township/wiki/Countess-Dysart)
 ### [Cassiopeia Quandry](https://github.com/kaseido/new-victoria-township/wiki/Cassiopeia-Quandry)
 ### [Miss Perspicacity Frost](https://github.com/kaseido/new-victoria-township/wiki/Perspicacity-Frost)
