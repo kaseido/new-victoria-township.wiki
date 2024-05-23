@@ -15,7 +15,7 @@ The Frost Academy curriculum is built around real courses, both inworld and via 
 The curriculum includes the traditional finishing school elements:
 
 - Fashion
-- Etiquette
+- Etiquette (with an optional concentration in The Language of Flowers)
 - Fine Arts and Art Appreciation
 - History and Culture
 - Ballet (and that horrid contemporary nonsense like the waltz)
