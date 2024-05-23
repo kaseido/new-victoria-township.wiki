@@ -8,7 +8,7 @@ What precisely is the elder Frost sibling up to?
 ## Agents and Associates in Town
 ### [Perspicacity Frost](https://github.com/kaseido/new-victoria-township/wiki/Perspicacity-Frost)
 ### [Vivienne Ravenwood](https://github.com/kaseido/new-victoria-township/wiki/Vivienne-Ravenwood)
-## Sootyside/Townie Friction
+## Agents and Associates in Sootyside
 
 # Phase Two
 ## The Operations Room
