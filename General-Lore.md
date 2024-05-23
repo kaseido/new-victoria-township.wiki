@@ -32,3 +32,5 @@ We have also drawn on:
 ### Warehouse 13
 ### the X-Men comics
 ### pre-reboot Tomb Raider
+### Star Trek
+### the Marvel Cinematic Universe
