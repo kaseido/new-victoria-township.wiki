@@ -8,7 +8,8 @@ While it is generally recognized that the Isles' black sand beaches are the resu
 ## Technology
 (No good defining limits yet. Steam or retro-future versions of contemporary tech probably ok, actual post-dieselpunk technology not. Need to clarify)
 ## Time Travel and Parallel Universes
-The Temporal Prime Directive is _strictly_ enforced (OOC rule)
+The Temporal Prime Directive is _strictly_ enforced (OOC rule).
+
 Do not call down upon us agents of either the [Department of Temporal Investigations](https://memory-alpha.fandom.com/wiki/Department_of_Temporal_Investigations) or the [Time Variance Authority](https://marvelcinematicuniverse.fandom.com/wiki/Time_Variance_Authority). 
 ## Space Travel
 Absolutely does not exist until The Quandry Chronicles, Book Three
