@@ -1,18 +1,41 @@
 # Lore That Is General
 ## OOC Environments
-The Dreadnought is an OOC club: contemporary attire is welcome.
+### The Dreadnought 
 
-The Mikawa Museum often hosts OOC events, featuring the work of SL photographers. Again, any attire is welcome.
+is an OOC club: contemporary attire is welcome.
 
-Stalky Field hosts both IC and OOC events. (we may need some system of indicating which is in progress - green/red flags?)
+### The Mikawa Museum 
+
+often hosts OOC events, featuring the work of SL photographers. Again, any attire is welcome.
+
+###Stalky Field 
+
+hosts both IC and OOC events. (we may need some system of indicating which is in progress - green/red flags?)
+
+IC/OOC events include a range of equestrian events, En Garde fencing, Unity Maxim archery and pistol target practice, and registered duels. 
 
 Please do not RP with OOC guests. 
+
 ## Establishment of the Township
 In the mid-1880s, shares were sold in a venture to establish New Victoria Township in the remote Kasiopeia Isles. Various devotees of the Goddess of Fortune signed on, gambling in hopes of a better, different, or simply distant life. 
 
 Sufficient funds were raised to enable the founding of the colony. With its success, money is pouring in for a second-round financing, to expand the town substantially. Plans include a major sea-, air-, and aether-port; expansion of the industrial facilities; housing suitable for wealthy investors; and a proper city center. Rumors have it that persons of the exsanguinated persuasion are substantial second-round investors, and may commission a neighborhood addressing their nocturnal needs. 
 
 While it is generally recognized that the Isles' black sand beaches are the result of volcanic activity, no volcanoes have been scouted in the surrounding seas. There is clearly nothing to be concerned about in that regard. 
+
+New Victoria Township is newly-opened: by definition, all its residents have come from elsewhere, and there are few if any pre-existing relationships among residents. 
+
+## Roleplay
+### Open RP
+
+Generally, anything that might take place in a Victorian Steampunk colony town is fine. Day-to-day interactions are strongly encouraged. Subject to lore guidelines (and the LL TOS, the New Victoria Township TOS, and a modicum of sense), anything goes. 
+
+Non-residents are enthusiastically welcomed to join in IC open RP in public venues: come in character, or pick up a top hat and wing it. 
+
+### GM-Run Events
+
+GM-run events are application-only. Members of the community whose applications have previously been accepted are welcome to submit only a short note detailing the desired nature of their participation in an event. 
+
 ## Technology
 (No good defining limits yet. Steam or retro-future versions of contemporary tech probably ok, actual post-dieselpunk technology not. Need to clarify)
 ## Time Travel and Parallel Universes
