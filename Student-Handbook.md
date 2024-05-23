@@ -1,7 +1,34 @@
+## The Course of Study
+
+The course of study at the Frost Academy involves completion of [x number of courses], of which the following are required of all students:
+
+### Etiquette I: General Etiquette
+### Etiquette II: Encountering The Peerage
+### Introduction to History and Culture
+### Fundamentals of Ladylike Combat
+### One Physical Education course per term
+### One intermediate or advanced course in a field outside one's major
+
+All students are required to complete the requirements for at least one Major. These include:
+### Social Graces
+### Ladylike Combat
+### Applied Intelligencer Arts
+### Extraordinary Science and Engineering
+### Sports and Leisure Pursuits
+
+Students are free to take as many elective courses as they choose. 
+
+On completion of the Course of Study, students may apply for consideration for graduation. Forms are available in the Administration Building or on the website. The Headmistress will review the application, and if all requirements have been met, will make arrangments with the student for a final oral examination or demonstration of practical skills, which may be conducted in public or in private at the student's discretion. 
+
+Upon satisfactory completion of the final examination, the student will have all the rights and privileges of a graduate of The Frost Academy. The public graduation event is purely ceremonial, but participation is required in order to obtain one's diploma, top hat, and sword. 
+
+
+## Rules of Conduct
+
 ### Duels
 Duels past first blood are strictly prohibited. Violators will be expelled (that is, violators _causing_ grievous injury or death: victims will have more pressing concerns).
 
-### Infractions and Punishments
+## Infractions and Punishments
 A chart of infractions and their respective punishments will be posted within the Academy and on the website. The chart is absolutely _not_ to be used for "bingo," or as any sort of challenge.  
 
 For those choosing chastisement, you may request a specific faculty member, and choose a private or public venue. 
