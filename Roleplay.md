@@ -29,6 +29,14 @@ However, we have much more wide-ranging offerings, including:
 - Ladylike Combat (this does _not_ include Major Mainwaring's practicum on the Maxim Gun!)
 - Applied Intelligencer Arts (alumnae have considerably more options than Her Majesty's Service: we facilitate discreet contacts with a range of private employers)
 
+## Sootyside
+
+Dreadnought Road separates the Township _proper_ from the workers' quarter. While some of its residents claim to be "inventors" or "technologists," they all have either dirty fingernails or unmentionable diseases.
+
+Sootyside is a hotbed of lawlessness and revolutionary settlement. It is even rumored that their neighborhood pub is named after a legendary destroyer of honest gentlemen's property! Imagine! 
+
+However, the various enterprises there _are_ in need of labor, of both the horizontal and vertical sorts. Applications are available inworld and in the Orientation Building (though out of the view of those of a more delicate nature). 
+
 ## Open RP
 
 As always, all speech and actions must not violate the Linden Lab TOS, the New Victoria Township TOS, or expectations of decent human behavior. In order to ensure safety and fun, the Moderators freely swing the banhammer, particularly against errant visitors. 
