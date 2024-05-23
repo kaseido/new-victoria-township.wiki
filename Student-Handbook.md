@@ -27,6 +27,8 @@ All students are required to complete the requirements for at least one Major. T
 
 Students are free to take as many elective courses as they choose. 
 
+## Graduation
+
 On completion of the Course of Study, students may apply for consideration for graduation. Forms are available in the Administration Building or on the website. The Headmistress will review the application, and if all requirements have been met, will make arrangments with the student for a final oral examination or demonstration of practical skills, which may be conducted in public or in private at the student's discretion. 
 
 Upon satisfactory completion of the final examination, the student will have all the rights and privileges of a graduate of The Frost Academy. The public graduation event is purely ceremonial, but participation is required in order to obtain one's diploma, top hat, and sword. 
