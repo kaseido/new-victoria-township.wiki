@@ -15,6 +15,7 @@ Majors include the traditonal finishing school elements:
 - Etiquette
 - Fine Arts and Art Appreciation
 - History and Culture
+- Leisure Arts (the Scarlet Alcove is _not_ a satellite campus, young ladies!)
 
 However, we have a much more wide ranging curriculum, including: 
 - Steampunk Literature, Arts, and Crafts
