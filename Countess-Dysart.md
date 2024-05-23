@@ -3,4 +3,4 @@ After her husband the Earl's unfortunate passing, his grieving widow could no lo
 
 Knowing that new settlements have no place for idle hands, she chose to put her lifelong skills of managing a great estate to use, and commissioned The Dysart Hotel. Unfortunately, as she tells it, a ship bearing a supply of the finest furnishings was lost at sea, and she was forced to make do with goods passed over by other establishments, but readily available.
 
-The Dysart Hotel certainly has the finest accommodations in town, and its chef is second to none. The black mold truly is unfortunate, and new furnishings _are_ on order from the home country, and due within several months - surely. 
+The Dysart Hotel certainly has the finest public accommodations in town, and its chef is second to none. The black mold truly is unfortunate, and new furnishings _are_ on order from the home country, and due within several months - surely. 
