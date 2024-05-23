@@ -58,7 +58,7 @@ Duels past first blood are strictly prohibited. Violators will be expelled (that
 
 We have no knowledge of such things, and strictly prohibit them.
 
-Proof of membership is required for graduation in the Major in Applied Intelligencer Arts. 
+Proof of membership in at least one is required for graduation in the Major in Applied Intelligencer Arts. 
 
 ## Infractions and Punishments
 A chart of infractions and their respective punishments will be posted within the Academy and on the website. The chart is absolutely _not_ to be used for "bingo," or as any sort of challenge.  
