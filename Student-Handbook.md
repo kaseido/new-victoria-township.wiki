@@ -3,10 +3,13 @@
 The course of study at the Frost Academy involves completion of [x number of courses], of which the following are required of all students:
 
 ### Etiquette I: General Etiquette
+### One Intermediate or Advanced course in the Etiquette Department
 ### Introduction to History and Culture
 ### Fundamentals of Ladylike Combat
 ### Foundations of the Extraordinary Disciplines
 ### One Physical Education course per term 
+
+(Fundamentals of Ladylike Combat may be counted towards this requirement _once_)
 
 (for those distressed by this requirement, please note that Languor and Fainting has been approved for credit)
 ### One intermediate or advanced course in a field outside one's major
