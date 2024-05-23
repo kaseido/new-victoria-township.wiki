@@ -14,7 +14,7 @@ Majors include:
 - Fashion
 - Etiquette
 - Fine Arts and Art Appreciation
-- Extraordinary Science
+- Extraordinary Science ("Mad" is just such a tediously bourgeois appellation, don't you agree?)
 - Extraordinary Engineering
 - History and Culture
 - Charity and Advocacy
