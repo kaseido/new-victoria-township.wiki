@@ -1,5 +1,6 @@
 ### G. Aeon
 ### Aviv Shepard
+### Ada Tyrell
 ### [Vivienne Ravenwood](https://github.com/kaseido/new-victoria-township/wiki/Vivienne-Ravenwood)
 ### [Countess Dysart](https://github.com/kaseido/new-victoria-township/wiki/Countess-Dysart)
 ### [Cassiopeia Quandry](https://github.com/kaseido/new-victoria-township/wiki/Cassiopeia-Quandry)
