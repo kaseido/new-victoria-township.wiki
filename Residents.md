@@ -1,4 +1,4 @@
-### G. Aeon
+### [G. Aeon](https://github.com/kaseido/new-victoria-township/wiki/G-Aeon)
 ### Aviv Shepard
 ### [Ada Tyrell](https://github.com/kaseido/new-victoria-township/wiki/Ada-Tyrell)
 ### [Vivienne Ravenwood](https://github.com/kaseido/new-victoria-township/wiki/Vivienne-Ravenwood)
