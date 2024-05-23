@@ -1,1 +1,7 @@
-dfdfee
+Headmistres of the Frost Academy for Young Ladies of Distinction.
+
+Eldest daughter of Sir William Frost, a gentleman well known for having made fortunes several times over by shrewdly investing in promising young inventors. Unable to inherit, absent the demise of her older brother, or to pursue a career, Miss Frost associated herself early on with the New Victoria Township enterprise, buying in as a founding member. 
+
+Miss Frost seems quite content in her role of shaping young ladies into the flower of British womanhood. 
+
+She is noted for her skills as an equestrienne and fencer, and seems to prefer the solitude of her mansion in the evenings, as lights are often visible upstairs long into the night. 
