@@ -59,6 +59,12 @@ We recognize current trends in Minoan-inspired steampunk attire. We are an adult
 
 Public behavior _must_ conform to Victorian manners, customs, and expectations. Private behavior stays private. 
 
+## Combat
+
+We use the Unity Maxim system for weaponry. Non-consensual combat is strictly prohibited. 
+
+Challenges to duel must be registered with the Governor, who will oversee the customary negotiations as to time, rules, and weapons. All duels must be held at Stalky Field. 
+
 ## GM-Run Events
 
 GM-run events are application-only. Members of the community whose applications have previously been accepted are welcome to submit only a short note detailing the desired nature of their participation in an event. 
