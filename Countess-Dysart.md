@@ -1,5 +1,5 @@
 # Countess [name] Dysart
-After her husband the Earl's unfortunate passing, his grieving widow could no longer bear the sight of the family estate. The founding of New Victoria Township struck her as an opportunity for a fresh start, inspiring her to sell her holdings to some upstart inventor or industrialist or other. 
+After her husband the Earl's unfortunate passing, his grieving widow could no longer bear the sight of the family estate. The founding of New Victoria Township struck her as an opportunity for a fresh start, inspiring her to sell her holdings to some upstart inventor or industrialist or other, and pack her bags for the colonies. 
 
 Knowing that new settlements have no place for idle hands, she chose to put her lifelong skills of managing a great estate to use, and commissioned The Dysart Hotel. Unfortunately, as she tells it, a ship bearing a supply of the finest furnishings was lost at sea, and she was forced to make do with goods passed over by other establishments, but readily available.
 
