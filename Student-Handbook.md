@@ -8,4 +8,4 @@ For those choosing chastisement, you may request a specific faculty member, and 
 
 For those consenting to corporal punishments, please refer to faculty biographical statements for their willingness to administer such things. You may request a specific faculty member, and choose a private or public venue. Please do not make requests of faculty who have not indicated their availability. 
 
-Students reasonably suspect of infractions for which sufficient proof cannot be provided will be offered a place in the Major in the Applied Intelligencer Arts. 
+Students reasonably suspected of infractions for which sufficient proof cannot be provided will be offered a place in the Major in the Applied Intelligencer Arts. 
