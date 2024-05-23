@@ -8,7 +8,7 @@ Positions on the faculty and among the student body are available by application
 
 To ensure compliance with the Linden Lab TOS and applicable law, all avatars must be visibly over 18 and roleplay as 18-24 year old characters. Ageplay of any form is strictly prohibited. Applications will require substantial details of your character, including age and appearance. 
 
-The Frost Academy curriculum is built around real courses, both inworld and via the website, with a core curriculum required for graduation and a range of electives. Student course process is tracked in dossiers available to individual students on the website or in the Administration Building. 
+The Frost Academy curriculum is built around real courses, both inworld and via the website. Student progression towards graduation is tracked in dossiers available to individual students on the website or in the Administration Building. 
 
 # Curriculum
 
