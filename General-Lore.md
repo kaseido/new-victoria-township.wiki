@@ -41,6 +41,8 @@ Absolutely does not exist until The Quandry Chronicles, Book Three
 Canon 1889 plus Steampunk: nothing before canon-1814 or past canon-1914.
 
 We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion. 
+
+We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion. 
 ## Fiction
 All Victorian fiction, original and contemporary, is true, particularly adventure and scientific romance. 
 
