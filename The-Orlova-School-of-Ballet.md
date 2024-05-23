@@ -1,0 +1,3 @@
+The Countess Xenia Orlova School of Ballet is currently seeking candidates for the position of _premier maître de ballet en chef_. Candidates should contact [Miss Perspicacity Frost](https://github.com/kaseido/new-victoria-township/wiki/Perspicacity-Frost) to arrange an interview and audition.
+
+New Victoria Township is grateful to Countess Orlova for her generous donation in support of the School. Should she ever choose to leave St. Petersburg, she would find the warmest of welcomes in our town. 
