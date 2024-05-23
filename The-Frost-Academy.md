@@ -36,9 +36,25 @@ Applications for positions on the faculty and with the student body are availabl
 
 
 ## Faculty and Staff
-### Miss Perspicacity Frost
+### [Miss Perspicacity Frost](https://github.com/kaseido/new-victoria-township/wiki/Perspicacity-Frost)
+
 Headmistress
+Fencing
+Equestrian
+Ladylike Combat
+
 ### [Professor Cassiopeia Quandry](https://github.com/kaseido/new-victoria-township/wiki/Cassiopeia-Quandry)
+
+Astronomy
+Egyptology
+Extraordinary Science
+Adventuring
 ### [Maj. (Ret'd) The Honourable E.V.L. Mainwaring](https://github.com/kaseido/new-victoria-township/wiki/EVL-Mainwaring)
-### [Lady Mikawa Tatsu](https://github.com/kaseido/new-victoria-township/wiki/Lady-Tatsu)
+
+Physical Education
+Deportment
+Adventuring
+Ladylike Combat
+
 ### [Dr. Kaswar Singh](https://github.com/kaseido/new-victoria-township/wiki/Kaswar-Singh)
+Extraordinary Science
