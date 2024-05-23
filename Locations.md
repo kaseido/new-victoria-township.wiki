@@ -1,4 +1,4 @@
-# Sootyside
+# [Sootyside](https://github.com/kaseido/new-victoria-township/wiki/General-Lore#sootyside)
 ### G. Aeon
 ### The Dreadnought
 ### [Stables](https://github.com/kaseido/new-victoria-township/wiki/Stables)
