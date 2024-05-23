@@ -19,7 +19,7 @@ The curriculum includes the traditional finishing school elements:
 - History and Culture
 - Leisure Arts (the Scarlet Alcove is _not_ a satellite campus, young ladies!)
 
-However, we have a much more wide ranging curriculum, including: 
+However, we have much more wide-ranging offerings, including: 
 - Steampunk Literature, Arts, and Crafts
 - Extraordinary Science ("Mad" is just such a tediously bourgeois appellation, don't you agree?)
 - Extraordinary Engineering (by no means limited to the merely explosive, despite the views of certain members of the faculty)
