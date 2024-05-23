@@ -45,6 +45,8 @@ Canon 1889 plus Steampunk: nothing before canon-1814 or past canon-1914.
 
 We have recommendations for a range of outfitters on the website and in the Orientation Building inworld. 
 
+We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion. 
+
 ### Behavior
 
 Public behavior _must_ conform to Victorian manners, customs, and expectations. Private behavior stays private. 
