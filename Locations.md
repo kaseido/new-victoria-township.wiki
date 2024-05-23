@@ -1,7 +1,7 @@
 # Sootyside
 ### G. Aeon
 ### The Dreadnought
-### Stables
+### [Stables](https://github.com/kaseido/new-victoria-township/wiki/Stables)
 ### The Crimson Alcove
 ### [Aviv's shop]
 ### [Ada's shop]
