@@ -13,7 +13,7 @@ The course of study at the Frost Academy involves completion of [x number of cou
 
 (Fundamentals of Ladylike Combat may be counted towards this requirement _once_)
 
-(for those distressed by this requirement, please note that Languor and Fainting has been approved for credit)
+(for those experiencing distress upon reading this, please note that Languor and Fainting has been approved for credit)
 
 
 ## Majors
