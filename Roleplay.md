@@ -9,7 +9,9 @@ To ensure compliance with the Linden Lab TOS and applicable law, all avatars mus
 
 The Frost Academy curriculum is built around real courses, both inworld and via the website, with a core curriculum required for graduation and a range of electives. Student course process is tracked in dossiers available to individual students on the website or in the Administration Building. 
 
-Majors include the traditonal finishing school elements:
+### Curriculum
+
+The curriculum includes the traditional finishing school elements:
 
 - Fashion
 - Etiquette
