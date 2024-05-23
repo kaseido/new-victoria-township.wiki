@@ -15,7 +15,7 @@ Majors include:
 - Etiquette
 - Fine Arts and Art Appreciation
 - Extraordinary Science ("Mad" is just such a tediously bourgeois appellation, don't you agree?)
-- Extraordinary Engineering
+- Extraordinary Engineering (by no means limited to the merely explosive, despite the views of certain members of the faculty)
 - History and Culture
 - Charity and Advocacy
 - Ladylike Combat
