@@ -19,7 +19,7 @@ Majors include:
 - History and Culture
 - Steampunk Literature, Arts, and Crafts
 - Charity and Advocacy
-- Ladylike Combat (this does _not_ include Major Mainwaring's practicum in the Maxim Gun!)
+- Ladylike Combat (this does _not_ include Major Mainwaring's practicum on the Maxim Gun!)
 - Applied Intelligencer Arts
 
 ## Open RP
