@@ -27,9 +27,19 @@ As always, all speech and actions must not violate the Linden Lab TOS, the New V
 
 Generally, anything that might take place in a Victorian Steampunk colony town is fine. Day-to-day interactions are strongly encouraged. 
 
-Public behavior _must_ conform to Victorian manners, customs, and expectations. Private behavior stays private. 
-
 Non-residents are enthusiastically welcomed to join in IC open RP in public venues: come in character, or pick up a top hat and wing it. 
+
+## Dress and Behavior
+
+### Dress
+
+Canon 1889 plus Steampunk: nothing before canon-1814 or past canon-1914.
+
+We have recommendations for a range of outfitters on the website and in the Orientation Building inworld. 
+
+### Behavior
+
+Public behavior _must_ conform to Victorian manners, customs, and expectations. Private behavior stays private. 
 
 ## GM-Run Events
 
