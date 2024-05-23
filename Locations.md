@@ -16,7 +16,7 @@
 ### Enoch's Hammer Brewpub
 ### Ravenwood Inn
 ### The Mikawa Gallery of Fine Art
-### The Orlova School of Ballet
+### [The Orlova School of Ballet](https://github.com/kaseido/new-victoria-township/wiki/The-Orlova-School-of-Ballet)
 ### Speedwell Park
 ### Parasol Park
 
