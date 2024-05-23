@@ -18,3 +18,8 @@ Sources include:
 ### H.G. Wells
 ### Gail Carriger
 ### Alan Moore
+
+We have also drawn on:
+### Warehouse 13
+## the X-Men comics
+### pre-reboot Tomb Raider
