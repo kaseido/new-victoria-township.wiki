@@ -36,6 +36,18 @@ Upon satisfactory completion of the final examination, the student will have all
 
 ## Rules of Conduct
 
+### Forms of Address
+
+### Behaviour on Academy Grounds
+
+- Uniform Requirements
+
+Students must be in proper uniform at all times during Academy events and in Academy facilites. Athletic and sporting uniforms must be worn for their appropriate purposes, and may not be worn outside the relevant facilities. 
+
+Uniform modifications are prohibited, unless written permission has been obtained from a faculty member in the Fashion Department. Tedious and tacky modifications will not be approved; but the daring, shocking, and creative have a fair chance. 
+
+### Attendance
+
 ### Duels
 Duels past first blood are strictly prohibited. Violators will be expelled (that is, violators _causing_ grievous injury or death: victims will have more pressing concerns).
 
