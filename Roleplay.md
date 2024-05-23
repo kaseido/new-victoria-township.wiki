@@ -61,7 +61,7 @@ Public behavior _must_ conform to Victorian manners, customs, and expectations. 
 
 ## Combat
 
-We use the Unity Maxim system for weaponry. Non-consensual combat is strictly prohibited. 
+We use the Unity Maxim system for weaponry. Non-consensual combat is strictly prohibited, as is non-consensual lethality. Should you consent, we are confident that someone will be available to arrange your demise. 
 
 Challenges to duel must be registered with the Governor, who will oversee the customary negotiations as to time, rules, and weapons. All duels must be held at Stalky Field. 
 
