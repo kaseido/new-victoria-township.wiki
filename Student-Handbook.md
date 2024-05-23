@@ -20,7 +20,7 @@ The course of study at the Frost Academy involves completion of [x number of cou
 
 All students are required to complete the requirements for at least one Major. These include:
 ### Social Graces
-### Ladylike Combat
+### The Humanities (Arts, Literature, and History)
 ### Applied Intelligencer Arts
 ### Extraordinary Science and Engineering
 ### Sports and Leisure Pursuits
