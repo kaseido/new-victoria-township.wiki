@@ -21,5 +21,5 @@ Sources include:
 
 We have also drawn on:
 ### Warehouse 13
-## the X-Men comics
+### the X-Men comics
 ### pre-reboot Tomb Raider
