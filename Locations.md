@@ -9,7 +9,7 @@
 
 # Township
 ### [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
-### The Dysart Hotel
+### [The Dysart Hotel](https://github.com/kaseido/new-victoria-township/wiki/The-Dysart-Hotel)
 ### Gravesend Asylum
 ### The Cavendish Club
 ### The Curiosity Club
