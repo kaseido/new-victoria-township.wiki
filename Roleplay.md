@@ -9,12 +9,14 @@ To ensure compliance with the Linden Lab TOS and applicable law, all avatars mus
 
 The Frost Academy curriculum is built around real courses, both inworld and via the website, with a core curriculum required for graduation and a range of electives. Student course process is tracked in dossiers available to individual students on the website or in the Administration Building. 
 
-Majors include:
+Majors include the traditonal finishing school elements:
 
 - Fashion
 - Etiquette
 - Fine Arts and Art Appreciation
 - History and Culture
+
+However, we have a much more wide ranging curriculum, including: 
 - Steampunk Literature, Arts, and Crafts
 - Extraordinary Science ("Mad" is just such a tediously bourgeois appellation, don't you agree?)
 - Extraordinary Engineering (by no means limited to the merely explosive, despite the views of certain members of the faculty)
