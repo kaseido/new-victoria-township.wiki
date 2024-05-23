@@ -12,7 +12,7 @@ Sources include:
 ### Rudyard Kipling
 ### Jules Verne
 ### H.Rider Haggard
-## H.P. Lovecraft
+### H.P. Lovecraft
 ### Edgar Rice Burroughs
 ### H.G. Wells
 ### Gail Carriger
