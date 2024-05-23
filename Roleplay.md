@@ -17,6 +17,7 @@ The curriculum includes the traditional finishing school elements:
 - Etiquette
 - Fine Arts and Art Appreciation
 - History and Culture
+- Ballet (and that horrid contemporary nonsense like the waltz)
 - Leisure Arts (the Scarlet Alcove is _not_ a satellite campus, young ladies!)
 
 However, we have much more wide-ranging offerings, including: 
