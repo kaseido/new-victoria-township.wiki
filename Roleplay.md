@@ -18,7 +18,7 @@ Majors include:
 - Extraordinary Engineering (by no means limited to the merely explosive, despite the views of certain members of the faculty)
 - History and Culture
 - Steampunk Literature, Arts, and Crafts
-- Charity and Advocacy
+- Charity and Advocacy (orphans and members of the lower orders will be provided, no need to supply your own)
 - Ladylike Combat (this does _not_ include Major Mainwaring's practicum on the Maxim Gun!)
 - Applied Intelligencer Arts
 
