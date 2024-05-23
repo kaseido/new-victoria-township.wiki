@@ -1,4 +1,8 @@
 # Lore That Is General
+## OOC Environments
+The Dreadnought is an OOC club: contemporary attire is welcome.
+The Mikawa Museum often hosts OOC events, featuring the work of SL photographers. Again, any attire is welcome.
+Please do not RP with OOC guests. 
 ## Establishment of the Township
 In the mid-1880s, shares were sold in a venture to establish New Victoria Township in the remote Kasiopeia Isles. Various devotees of the Goddess of Fortune signed on, gambling in hopes of a better, different, or simply distant life. 
 
