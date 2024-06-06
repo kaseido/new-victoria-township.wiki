@@ -1,4 +1,12 @@
 # Roleplay
+
+## Conversation
+
+We aim to be a living community, and conversation is our foundation. We encourage text interchanges that feel natural and real-time, rather than like a novelization. 
+
+We encourage you to aim for a Victorian/Steampunk feel, but there's no pressure to have the language down, or to be dressed in perfect Late Summer 1889. Have fun with it!
+
+
 ## [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
 
 ## Sootyside
@@ -21,7 +29,7 @@ Non-residents are enthusiastically welcomed to join in IC open RP in public venu
 
 ### Dress
 
-Canon 1889 plus Steampunk: nothing before canon-1814 or past canon-1914.
+Canon 1889 plus Steampunk: please avoid fashions from before canon-1814 or past canon-1914.
 
 We have recommendations for a range of outfitters on the website and in the Orientation Building inworld. 
 
@@ -29,11 +37,13 @@ We recognize current trends in Minoan-inspired steampunk attire. We are an adult
 
 ### Behavior
 
-Public behavior _must_ conform to Victorian manners, customs, and expectations. Private behavior stays private. 
+Public behavior _must_ reflect Victorian manners, customs, and expectations (don't be vulgar). Private behavior stays private. 
 
 ## Combat
 
-We use the Unity Maxim system for weaponry. Non-consensual combat is strictly prohibited, as is non-consensual lethality. Should you consent, we are confident that someone will be available to arrange your demise. 
+We don't require meters or HUDs.
+
+We do support the Unity Maxim system for weaponry. Non-consensual combat is strictly prohibited, as is non-consensual lethality. Should you consent, we are confident that someone will be available to arrange your demise. 
 
 Challenges to duel must be registered with the Governor, who will oversee the customary negotiations as to time, rules, and weapons. All duels must be held at Stalky Field. 
 
