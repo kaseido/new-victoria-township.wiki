@@ -1,5 +1,5 @@
 # Certificates and Degrees
-## Certificate in Ladylike Arts
+## Certificate Of Proficency
 ### Required classes:
 
 Etiquette I
@@ -13,7 +13,7 @@ Classical Music Appreciation
 2 classes in Leisure Arts
 
 
-## Associate in Ladylike Arts
+## Associate of Arts
 ### All courses above, plus:
 
 Etiquette III: Intermediate Conversation and Hostessing
@@ -27,7 +27,7 @@ Etiquette III: Intermediate Conversation and Hostessing
 2 electives, free choice
 
 
-## Bachelor of Ladylike Arts
+## Bachelor of Arts
 ### All courses above, plus the requirements for any Major:
 
 [Culture](https://github.com/kaseido/new-victoria-township/wiki/Culture)
