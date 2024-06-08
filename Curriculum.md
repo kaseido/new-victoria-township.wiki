@@ -14,4 +14,17 @@ Classical Music Appreciation
 
 
 ## Associate in Ladylike Arts
+### All courses above, plus:
+
+Etiquette III: Intermediate Conversation and Hostessing
+
+19th Century History
+
+2 classes in Culture
+
+2 additional classes in Leisure Arts (no duplication)
+
+2 electives, free choice
+
+
 ### Bachelor of Ladylike Arts
