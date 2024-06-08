@@ -27,4 +27,13 @@ Etiquette III: Intermediate Conversation and Hostessing
 2 electives, free choice
 
 
-### Bachelor of Ladylike Arts
+## Bachelor of Ladylike Arts
+### All courses above, plus the requirements for any Major:
+Culture
+Extraordinary Science and Engineering
+Intelligencer Arts
+Ladylike Arts
+Leisure Arts
+Neo-Victorian Literature
+The Victorian Era
+
