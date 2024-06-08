@@ -34,9 +34,9 @@ Etiquette III: Intermediate Conversation and Hostessing
 
 [Extraordinary Science and Engineering](https://github.com/kaseido/new-victoria-township/wiki/Extraordinary-Science-and-Engineering)
 
-Intelligencer Arts
+[Intelligencer Arts](https://github.com/kaseido/new-victoria-township/wiki/Intelligencer-Arts)
 
-Ladylike Arts
+[Ladylike Arts](https://github.com/kaseido/new-victoria-township/wiki/Ladylike-Arts)
 
 Leisure Arts
 
