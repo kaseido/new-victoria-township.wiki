@@ -40,7 +40,7 @@ Etiquette III: Intermediate Conversation and Hostessing
 
 [Leisure Arts](https://github.com/kaseido/new-victoria-township/wiki/Leisure-Arts)
 
-Neo-Victorian Literature
+[Neo-Victorian Literature](https://github.com/kaseido/new-victoria-township/wiki/Neo%E2%80%90Victorian-Literature)
 
 The Victorian Era
 
