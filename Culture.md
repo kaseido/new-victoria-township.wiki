@@ -1,7 +1,10 @@
 # Culture
 * indicates a requirement for the Certificate
+
 ** indicates a requirement for the Associates Degree
+
 *** indicates a requirement for the Major
+
 
 ## Courses Offered
 
