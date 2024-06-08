@@ -1,8 +1,10 @@
 # Mission Statement
 
+[TBD]
+
 # Roleplay
 
-Frost Academy RP is the heart of the New Victoria Township community. In addition to the Academy building, Frost Academy RP takes place in the Administration Building, the Library, the Orlova School of Ballet, the Grand Ballroom, the Gravesend Asylum, Speedwell Park, the student boardinghouses and faculty houses, and the Frost Mansion. Of course, all the town facilities other than private spaces are available for open RP by Academy faculty and students.
+Frost Academy RP is the heart of the New Victoria Township community. In addition to the Academy building, Frost Academy RP takes place in the Administration Building, the Library, the Classroom Annex, the Astronomy and Physics building, the Orlova School of Ballet, the Grand Ballroom, the Gravesend Asylum, Speedwell Park, the student boardinghouses and faculty houses, and the Frost Mansion. Of course, all the town facilities other than private spaces are available for open RP by Academy faculty and students.
 
 Positions on the faculty and among the student body are available by application, with the Fall Term starting on September XX. Applications are available on the website or in the Administration Building. 
 
