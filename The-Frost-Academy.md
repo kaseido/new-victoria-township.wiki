@@ -12,25 +12,8 @@ To ensure compliance with the Linden Lab TOS and applicable law, all avatars mus
 
 The Frost Academy curriculum is built around real courses, both inworld and via the website. Student progression towards graduation is tracked in dossiers available to individual students on the website or in the Administration Building. 
 
-# Curriculum
+# [Curriculum](https://github.com/kaseido/new-victoria-township/wiki/Curriculum)
 
-The curriculum includes the traditional finishing school elements:
-
-- Fashion
-- Etiquette
-- History 
-- Arts and Literature
-- Ballet (and horrid contemporary nonsense like the waltz)
-- Leisure Arts (the Scarlet Alcove is _not_ a satellite campus, young ladies!)
-
-However, we have much more wide-ranging offerings, including: 
-- Steampunk Literature, Arts, and Crafts
-- Extraordinary Science ("Mad" is just such a tediously bourgeois appellation, don't you agree?)
-- Extraordinary Engineering (by no means limited to the merely explosive, despite the views of certain members of the faculty)
-- Extraordinary Botany (we stress identification of debilitating and lethal plants, in order to best avoid them, of course)
-- Charity and Advocacy (orphans and members of the lower orders will be provided, no need to supply your own)
-- Ladylike Combat (this does _not_ include Major Mainwaring's practicum on the Maxim Gun!)
-- Applied Intelligencer Arts (alumnae have considerably more options than Her Majesty's Service: we facilitate discreet contacts with a range of private employers)
 
 # Applications
 
