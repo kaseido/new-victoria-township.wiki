@@ -32,7 +32,7 @@ Etiquette III: Intermediate Conversation and Hostessing
 
 [Culture](https://github.com/kaseido/new-victoria-township/wiki/Culture)
 
-Extraordinary Science and Engineering
+[Extraordinary Science and Engineering](https://github.com/kaseido/new-victoria-township/wiki/Extraordinary-Science-and-Engineering)
 
 Intelligencer Arts
 
