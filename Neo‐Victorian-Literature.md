@@ -8,11 +8,13 @@
 
 ## Courses Offered
 
-The Difference Engine
-
 Leviathan
 
 Steamy Shorts (Steampunk short fiction)
+
+The Difference Engine
+
+The Irene Adler Series
 
 The Lady's Guide to Celestial Mechanics
 
@@ -23,6 +25,8 @@ The Parasolverse I: The Parasol Protectorate
 The Parasolverse Ii: The Finishing School Series
 
 The Parasolverse III: The Custard Protocol
+
+The Veronica Speedwell Mysteries
 
 [Steampunk Film & Television]
 
