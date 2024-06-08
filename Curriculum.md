@@ -1,6 +1,6 @@
 # Certificates and Degrees
 ## Certificate in Ladylike Arts
-Required classes:
+### Required classes:
 
 Etiquette I
 
