@@ -29,7 +29,8 @@ Etiquette III: Intermediate Conversation and Hostessing
 
 ## Bachelor of Ladylike Arts
 ### All courses above, plus the requirements for any Major:
-Culture
+
+[Culture](https://github.com/kaseido/new-victoria-township/wiki/Culture)
 
 Extraordinary Science and Engineering
 
