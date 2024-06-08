@@ -38,7 +38,7 @@ Etiquette III: Intermediate Conversation and Hostessing
 
 [Ladylike Arts](https://github.com/kaseido/new-victoria-township/wiki/Ladylike-Arts)
 
-Leisure Arts
+[Leisure Arts](https://github.com/kaseido/new-victoria-township/wiki/Leisure-Arts)
 
 Neo-Victorian Literature
 
