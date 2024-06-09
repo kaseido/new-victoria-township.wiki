@@ -4,10 +4,6 @@
 
 is an OOC club: contemporary attire is welcome.
 
-### The Mikawa Museum 
-
-often hosts OOC events, featuring the work of SL photographers. Again, any attire is welcome.
-
 ### Stalky Field 
 
 hosts both IC and OOC events. (we may need some system of indicating which is in progress - green/red flags?)
