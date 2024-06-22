@@ -50,5 +50,11 @@ Victorian Medicine & Surgery
 
 Anatomy & Medical Care of Ladies
 
-### 
+### [Governor Sir Clarence Edward Grantham, KCB](https://github.com/kaseido/new-victoria-township/wiki/Governor-Grantham)
+
+19th Century History
+
+Victorian Adventure Fiction
+
+
 
