@@ -17,8 +17,6 @@ In the mid-1880s, shares were sold in a venture to establish New Victoria Townsh
 
 Sufficient funds were raised to enable the founding of the colony. With its success, money is pouring in for a second-round financing, to expand the town substantially. Plans include a major sea-, air-, and aether-port; expansion of the industrial facilities; housing suitable for wealthy investors; and a proper city center. Rumors have it that persons of the exsanguinated persuasion are substantial second-round investors, and may commission a neighborhood addressing their nocturnal needs. 
 
-While it is generally recognized that the Isles' black sand beaches are the result of volcanic activity, no volcanoes have been scouted in the surrounding seas. There is clearly nothing to be concerned about in that regard. 
-
 New Victoria Township is newly-opened: by definition, all its residents have come from elsewhere, and there are few if any pre-existing relationships among residents. 
 
 ## Sootyside
