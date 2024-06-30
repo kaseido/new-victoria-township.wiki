@@ -20,7 +20,7 @@ We encourage you to aim for a Victorian/Steampunk feel, but there's no pressure 
 
 ## [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
 
-Frost Academy RP is the heart of the New Victoria Township community. In addition to the main Academy building, Frost Academy RP takes place in the Administration Building, the Library, the Classroom Annex, the Extraordinary Science Building and Speedwell Botanical Library, the Observatory, the Orlova School of Ballet, the Grand Ballroom, the student boardinghouses and faculty houses, and the Frost Mansion. Of course, all the town facilities other than private spaces are available for open RP by Academy faculty and students.
+Frost Academy RP is the heart of the New Victoria Township community. In addition to the main Academy building, Frost Academy RP takes place in the Administration Building, the Library, the Classroom Annex, the Extraordinary Science Building and Speedwell Botanical Library, the Observatory, the Orlova School of Ballet, the student boardinghouses and faculty houses, and the Frost Mansion. Of course, all the town facilities other than private spaces are available for open RP by Academy faculty and students.
 
 Positions on the faculty and among the student body are available by application, with courses beginning the first week of every month except December. Applications are available on the website or in the Administration Building. 
 
