@@ -1,6 +1,6 @@
 # Front Copy / Copy for Group Notices
 
-Welcome to New Victoria Township, opening in August 1889 as the brightest jewel in Her Majesty's Crown!
+Welcome to New Victoria Township, as of 1889 the brightest jewel* in Her Majesty's Crown!
 
 The Frost Academy, one of the Empire's premier institutions of ladylike learning, accepts applications from all who identify as young ladies aged 18-24. It is also seeking faculty and staff. 
 
@@ -9,6 +9,9 @@ We have fine residential and commercial properties to let, and many opportunitie
 May The Elder Gods Save The Queen!
 
 www.NewVictoriaTownship.com 
+
+* With all due respect to British India: while you have better food**, our weather is much more pleasant.
+** Please don't tell Chef Pierre of the Dysart Hotel that we said that - it's just that we love nothing more than a good curry. 
 
 
 # Notecard/ Elevator Pitch
