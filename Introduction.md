@@ -4,11 +4,13 @@ Welcome to New Victoria Township, the brightest jewel in Her Majesty's Crown!
 
 Opening in the Autumn of 1889 in the exotic Kasiopeia Isles, we are a new and ever-growing community welcoming law-abiding persons of all backgrounds.
 
-The Township is home to Miss Frost's Academy for Young Ladies of Distinction, one of the Empire's premier institutions of ladylike learning. The Academy is [link] accepting applications from all who identify as young ladies and who are between 18 and 24 years of age. We are also [link] hiring faculty, librarians, curators, and administrative staff. 
+The Township is home to Miss Frost's Academy for Young Ladies of Distinction, one of the Empire's premier institutions of ladylike learning. The Academy is [link when used on our website] accepting applications from all who identify as young ladies and who are between 18 and 24 years of age. We are also [link when used on our website] hiring faculty, librarians, curators, and administrative staff. 
 
 Our town eagerly welcomes the working classes, for shops, pubs, domestic, and industrial labour. Please see our Job Board for a list of available vacancies. 
 
 May The Elder Gods Save The Queen!
+
+[url] [Discord]
 
 
 # Notecard/ Elevator Pitch
