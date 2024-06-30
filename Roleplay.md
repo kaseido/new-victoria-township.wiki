@@ -11,9 +11,11 @@ Students at the Frost Academy must maintain profiles stating the age of their RP
 
 ## Conversation
 
-We aim to be a living community, and conversation is our foundation. We encourage text-chat interchanges that feel natural and real-time, rather than like a novelization. 
+We aim to be a living community, and conversation is our foundation. We encourage text-chat interchanges that feel natural and real-time, rather than like a novelization*. 
 
 We encourage you to aim for a Victorian/Steampunk feel, but there's no pressure to have the language down, or to be dressed in perfect Late Summer 1889. Have fun with it!
+
+* We are told that offering a cash bounty for the heads of para-RP'ers is unduly bloodthirsty, unladylike, and shows insufficient faith in the powers of free-market solutions. So we won't do it. 
 
 
 ## [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
