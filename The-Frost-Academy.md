@@ -58,9 +58,7 @@ The Speedwell Botanical Library is the location for field trips for classes in t
 
 # Faculty and Staff
 
-### [Miss Perspicacity Frost](https://github.com/kaseido/new-victoria-township/wiki/Perspicacity-Frost)
-
-Headmistress
+### [Miss Perspicacity Frost](https://github.com/kaseido/new-victoria-township/wiki/Perspicacity-Frost), Headmistress
 
 The Intelligencer Arts
 
