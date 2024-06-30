@@ -8,7 +8,7 @@ To enroll, students must complete an application online and undergo an interview
 
 # Introduction
 
-## _**So what’s the story? **_
+##**_ _So what’s the story?__**
 
 We’re starting small and manageable, with expansion plans in our back pocket. 
 
