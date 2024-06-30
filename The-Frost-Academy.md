@@ -51,7 +51,7 @@ The Observatory is home to many of Professor Quandrii's courses, and is used for
 
 ## The Extraordinary Science Building and Speedwell Botanical Library
 
-Most classes in Extraordinary Science are offered here. Extraordinary Scientists conduct their research in the lower levels; enter at your own risk. 
+Most classes in Extraordinary Science are offered here. Extraordinary Scientists conduct their research in the lower levels; enter at your own risk. And by the Elder Gods, DO NOT LET ANYTHING ESCAPE!
 
 The Speedwell Botanical Library is the location for field trips for classes in the botanical sciences, and a source of raw materials for pharmaceuticals used by the Extraordinary Scientists. 
 
