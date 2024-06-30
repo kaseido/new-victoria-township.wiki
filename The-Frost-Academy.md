@@ -8,9 +8,9 @@ Applications for positions on the faculty and with the student body are availabl
 
 ## The Academy Building
 
-The main building at One New Victoria Street houses the Fencing Salle, and the main classrooms for classes in The Victorian Era, Fashion, and Culture, with a dedicated Music Classroom. 
+The main building at One New Victoria Street houses the Fencing Salle and the main classrooms for classes in Ladylike Arts, The Victorian Era, Fashion, and Culture, with a dedicated Music Classroom. 
 
-The Headmistress's Office is upstairs behind the Fencing Salle. 
+The Headmistress's Office is in Room 6, upstairs behind the Fencing Salle. 
 
 Room 2 is often reserved for public events. 
 
