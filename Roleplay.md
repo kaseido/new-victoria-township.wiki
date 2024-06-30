@@ -70,6 +70,6 @@ GM-run events are application-only. Members of the community whose applications 
 
 ## Media and Communications Channels
 
-We encourage roleplay on the Discord RP channels and use for IC journals, letters home, and photography. 
+We encourage roleplay on the Discord RP channels and its use for IC journals, letters home, and photography. 
 
 Please see our Linktree for our social media sites.  
