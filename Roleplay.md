@@ -24,7 +24,7 @@ In addition to the main Academy building, Frost Academy RP takes place in the Ad
 
 Positions on the faculty and among the student body are available by application, with courses beginning the first week of every month except December. Applications are available on the website or in the Administration Building. 
 
-The Frost Academy curriculum is built around real courses inworld. Student progression towards graduation is tracked in dossiers available to individual students on the website or in the Administration Building. Please see the Course Catalog for course descriptions and degree requirements. 
+The Frost Academy curriculum is built around real courses inworld. Please see the Course Catalog for course descriptions and degree requirements. 
 
 ## Sootyside
 
