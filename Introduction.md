@@ -11,6 +11,7 @@ May The Elder Gods Save The Queen!
 www.NewVictoriaTownship.com 
 
 * With all due respect to British India: while you have better food**, our weather is much more pleasant.
+
 ** Please don't tell Chef Pierre of the Dysart Hotel that we said that - it's just that we love nothing more than a good curry. 
 
 
