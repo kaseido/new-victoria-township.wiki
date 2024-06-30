@@ -31,7 +31,7 @@ _To enroll, students must complete an application online and undergo an intervie
 
 We’re starting small and manageable, with expansion plans in our back pocket. 
 
-You don’t need to read a handbook of lore, or character classes, or fiddly rules. No HUDs, no meters. 
+You don’t need to read a handbook of lore, or deal with fiddly game mechanics. No HUDs, no meters. 
 
 If you have a character concept that’s plausible in a late Victorian/Steampunk world, you’re good. Limitations come from:
 
