@@ -45,9 +45,9 @@ Students reasonably suspected of infractions for which sufficient proof cannot b
 
 ## Expectations of Residential Students
 
-### Boardinghouses are considered "Academy Grounds:" the rules set forth above all apply. 
-### Male callers are strictly prohibited. 
-### The Housemistress may set and enforce curfews and lights-out policies, which must be followed.
+ - Boardinghouses are considered "Academy Grounds:" the rules set forth above all apply. 
+ - Male callers are strictly prohibited. 
+ - The Housemistress may set and enforce curfews and lights-out policies, which must be followed.
 
 ## A Secular Institution
 
