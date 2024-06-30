@@ -1,5 +1,5 @@
 # [Introduction](https://github.com/kaseido/new-victoria-township/wiki/Introduction)
-#[Locations](https://github.com/kaseido/new-victoria-township/wiki/Locations)
+# [Locations](https://github.com/kaseido/new-victoria-township/wiki/Locations)
 # [Residents](https://github.com/kaseido/new-victoria-township/wiki/Residents)
 # [Roleplay](https://github.com/kaseido/new-victoria-township/wiki/Roleplay)
 # [General Lore](https://github.com/kaseido/new-victoria-township/wiki/General-Lore)
