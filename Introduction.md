@@ -6,6 +6,10 @@ _We provide a rigorous curriculum of well-researched courses which require activ
 
 _To enroll, students must complete an application online and undergo an interview with the Headmistress inworld._
 
+[Prior to Beta Launch] Contact persephonegrace Aeon inworld for more information.
+
+[After Beta Launch] Contact kassiequandrii Resident inworld for more information, and please join our Discord: [permalink]
+
 # Introduction
 
 ## _So what's the story?_
