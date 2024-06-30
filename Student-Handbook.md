@@ -17,7 +17,7 @@ For students who have yet to complete LADY 101, a curtsy and "Sir" or "Ma'am" wi
 
 ### Uniform Requirements
 
-Students must be in proper uniform at all times during Academy events and in Academy facilities. Athletic and sporting uniforms must be worn for their appropriate purposes, and may not be worn outside the relevant facilities. 
+Students must be in proper uniform at all times during Academy events and in Academy facilities, other than their own boardinghouses. Athletic and sporting uniforms must be worn for their appropriate purposes, and may not be worn outside the relevant facilities. 
 
 Uniform modifications are prohibited, unless written permission has been obtained from a faculty member in the Fashion Department. Tedious and tacky modifications will not be approved; but the daring, shocking, and creative have a fair chance. 
 
