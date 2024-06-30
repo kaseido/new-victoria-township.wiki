@@ -15,12 +15,18 @@ We’re starting small and manageable, with expansion plans in our back pocket.
 You don’t need to read a handbook of lore, or character classes, or fiddly rules. No HUDs, no meters. 
 
 If you have a character concept that’s plausible in a late Victorian/Steampunk world, you’re good. Limitations come from:
+
 •	our status as an Adult region
+
 •	providing a consistent, immersive world to support roleplay
+
 •	things we don’t have the resources to properly support just yet
 
+
 We’re starting with two zones of roleplay: 
+
 •	Miss Frost’s Academy for Young Ladies of Distinction, and
+
 •	Sootyside, the industrial/working class community
 
 Miss Frost’s Academy encompasses students (young ladies 18-24), faculty, researchers, and staff (who may be of any age and background). We have a ballet school, art museum, library, observatory, botanical gardens, and Mad Extraordinary Science facility, along with faculty housing and student boardinghouses. 
