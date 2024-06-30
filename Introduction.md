@@ -2,7 +2,7 @@
 
 Welcome to New Victoria Township, the brightest jewel in Her Majesty's Crown!
 
-Located in the exotic Kasiopeia Isles, we are a new and ever-growing community welcoming law-abiding persons of all backgrounds.
+Opening in the Autumn of the Year of The Sleeper of Ry'leh 1889 in the exotic Kasiopeia Isles, we are a new and ever-growing community welcoming law-abiding persons of all backgrounds.
 
 The Township is home to Miss Frost's Academy for Young Ladies of Distinction, one of the Empire's premier institutions of ladylike learning. The Academy is [link] accepting applications from all who identify as young ladies and who are between 18 and 24 years of age. We are also [link] hiring faculty, librarians, curators, and administrative staff. 
 
