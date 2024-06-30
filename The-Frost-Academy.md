@@ -11,7 +11,7 @@ The Frost Academy curriculum is built around real courses inworld. Student progr
 
 # Applications
 
-Applications for positions on the faculty and with the student body are available from the Job Board in the Orientation Building, and on the website. 
+Applications for positions on the faculty and with the student body are available in the Orientation Building and on the website. 
 
 # [Student Handbook](https://github.com/kaseido/new-victoria-township/wiki/Student-Handbook)
 
