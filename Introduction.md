@@ -54,7 +54,7 @@ Miss Frost’s Academy encompasses students (young ladies 18-24), faculty, resea
 
 Much but not all of the Town Side of New Victoria Township is associated with the Academy, but it’s also got shops, cafes, gentlemen’s and ladies’ clubs, a hotel and grand ballroom – all desperately in need of staffing! 
 
-Sootyside is home to stables, pubs, tech and occult shops, factories, warehouses, and a brothel. All adult characters are welcome to join in the union movement, gamble on illegal midnight horse races, experiment with unusual and dangerous technologies, and generally mock the snooty Townies. 
+Sootyside is home to stables, pubs, tech and occult shops, factories, warehouses, and a brothel. All adult characters are welcome to join in the union movement, gamble on illegal midnight horse races, experiment with unusual and dangerous technologies, and generally mock the snooty Townies. Miss Frost's students are *strictly prohibited* from crossing Dreadnought Road after dark!
 
 At launch, we’re welcoming adult human characters only, to ensure we fill out the Academy and Sootyside. In subsequent Phases, we’re hoping to include the paranormal and extraterrestrials – but we want to do so through participatory storylines for everybody, to make their inclusion an exciting event. So hold onto your vampire, fey, or High Martian characters for now – we have plans!
 
