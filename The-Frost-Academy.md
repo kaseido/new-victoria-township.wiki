@@ -8,8 +8,6 @@ To ensure compliance with the Linden Lab TOS and applicable law, all avatars mus
 
 The Frost Academy curriculum is built around real courses inworld. Student progression towards graduation is tracked in dossiers available to individual students on the website or in the Administration Building. Please see the Course Catalog for course descriptions and degree requirements. 
 
-# [Curriculum](https://github.com/kaseido/new-victoria-township/wiki/Curriculum)
-
 
 # Applications
 
