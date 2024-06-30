@@ -17,6 +17,20 @@ We encourage you to aim for a Victorian/Steampunk feel, but there's no pressure 
 
 * We are told that offering a cash bounty for the heads of para-RP'ers is unduly bloodthirsty, unladylike, and shows insufficient faith in the powers of free-market solutions. 
 
+## OOC Environments
+
+### The Dreadnought 
+
+is an OOC DJ dance club: contemporary attire is welcome.
+
+### Stalky Field 
+
+hosts both IC and OOC events. (we may need some system of indicating which is in progress - green/red flags?)
+
+IC/OOC events include a range of equestrian events, En Garde fencing, Unity Maxim archery and pistol target practice, and registered duels. 
+
+Please do not RP with OOC guests. 
+
 
 ## [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
 
