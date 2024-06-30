@@ -27,7 +27,9 @@ is an OOC DJ dance club: contemporary attire is welcome.
 
 hosts both IC and OOC events. (we may need some system of indicating which is in progress - green/red flags?)
 
-IC/OOC events include a range of equestrian events, En Garde fencing, Unity Maxim archery and pistol target practice, and registered duels. 
+IC courses in Leisure Arts are held here, as are registered duels. 
+
+OOC events include a range of equestrian events, En Garde fencing, Unity Maxim archery and pistol target practice. The Lighthouse is an OOC gallery of SL photography, open to the public, and holding occasional OOC receptions.  
 
 Please do not RP with OOC guests. 
 
