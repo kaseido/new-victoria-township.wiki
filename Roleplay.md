@@ -25,7 +25,7 @@ is an OOC DJ dance club: contemporary attire is welcome.
 
 ### Stalky Field 
 
-hosts both IC and OOC events. (we may need some system of indicating which is in progress - green/red flags?)
+hosts both IC and OOC events.
 
 IC courses in Leisure Arts are held here, as are registered duels. 
 
