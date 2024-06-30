@@ -21,7 +21,7 @@ _To enroll, students must complete an application online and undergo an intervie
 
 [Prior to Beta Launch] Contact persephonegrace Aeon inworld for more information.
 
-[After Beta Launch] Contact kassiequandrii Resident inworld for more information, and please join our Discord: [permalink]
+[After Beta Launch] See our website, www.NewVictoriaTownship.com or contact kassiequandrii Resident inworld for more information, and please join our Discord: [permalink]
 
 # Introduction
 
