@@ -2,7 +2,7 @@
 
 ## Conversation
 
-We aim to be a living community, and conversation is our foundation. We encourage text interchanges that feel natural and real-time, rather than like a novelization. 
+We aim to be a living community, and conversation is our foundation. We encourage text-chat interchanges that feel natural and real-time, rather than like a novelization. 
 
 We encourage you to aim for a Victorian/Steampunk feel, but there's no pressure to have the language down, or to be dressed in perfect Late Summer 1889. Have fun with it!
 
