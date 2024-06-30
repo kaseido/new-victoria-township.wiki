@@ -1,4 +1,4 @@
-# Front Copy
+# Front Copy / Copy for Group Notices
 
 Welcome to New Victoria Township, the brightest jewel in Her Majesty's Crown!
 
