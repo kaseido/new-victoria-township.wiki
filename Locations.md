@@ -1,10 +1,10 @@
 # [Sootyside](https://github.com/kaseido/new-victoria-township/wiki/General-Lore#sootyside)
-### G. Aeon
+### G. Aeon, Private Detective
 ### The Dreadnought
 ### [Stables](https://github.com/kaseido/new-victoria-township/wiki/Stables)
 ### The Crimson Alcove
 ### [Aviv's shop]
-### [Ada's shop]
+### Tyrell's Technological Treasures
 ### The Lady Ludd Pub
 
 # Township
@@ -16,7 +16,6 @@
 ### Enoch's Hammer Brewpub
 ### Ravenwood Inn
 ### [The Orlova School of Ballet](https://github.com/kaseido/new-victoria-township/wiki/The-Orlova-School-of-Ballet)
-### Speedwell Park
 ### Parasol Park
 
 
