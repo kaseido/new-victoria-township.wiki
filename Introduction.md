@@ -1,10 +1,10 @@
 # Notecard/ Elevator Pitch
 
-_The Frost Academy is dedicated to preparing young women for success in Victorian society: not just in marriage, but in every field now available to women. We offer programs in Extraordinary Science (“Mad” is just so judgmental!), arts, leadership, athletics, and more. _
+_The Frost Academy is dedicated to preparing young women for success in Victorian society: not just in marriage, but in every field now available to women. We offer programs in Extraordinary Science (“Mad” is just so judgmental!), arts, leadership, athletics, and more._
 
 _We provide a rigorous curriculum of well-researched courses which require active student work and participation. Courses are held for one hour a week over four weeks, starting every month except December. Students may pursue certificates and degrees, but are also welcome to enroll in individual classes as they choose._
 
-_To enroll, students must complete an application online and undergo an interview with the Headmistress inworld. _
+_To enroll, students must complete an application online and undergo an interview with the Headmistress inworld._
 
 # Introduction
 
