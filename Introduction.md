@@ -46,7 +46,7 @@ We’re starting with two zones of roleplay:
 
 •	Sootyside, the industrial/working class community
 
-Miss Frost’s Academy encompasses students (young ladies 18-24), faculty, researchers, and staff (who may be of any age and background). We have a ballet school, art museum, library, observatory, botanical gardens, and Mad Extraordinary Science facility, along with faculty housing and student boardinghouses. 
+Miss Frost’s Academy encompasses students (young ladies 18-24), faculty, researchers, and staff (who may be of any age and background). We have a ballet school, art museum, library, observatory, botanical gardens, and Extraordinary Science facility, along with faculty housing and student boardinghouses. 
 
 Much but not all of the Town Side of New Victoria Township is associated with the Academy, but it’s also got shops, cafes, gentlemen’s and ladies’ clubs, a hotel and grand ballroom – all desperately in need of staffing! 
 
