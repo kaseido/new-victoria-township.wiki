@@ -33,7 +33,7 @@ This is where you may pick up applications for admission, enroll in courses, che
 
 This building is closed until needed.
 
-## The Orlova School of Ballet
+## [The Orlova School of Ballet](https://github.com/kaseido/new-victoria-township/wiki/The-Orlova-School-of-Ballet)
 
 The upstairs facilities in this building are used for calisthenics classes. The ballet studio is closed pending the hiring of qualified faculty. 
 
