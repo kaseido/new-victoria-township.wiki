@@ -9,11 +9,11 @@ For students who have yet to complete LADY 101, a curtsy and "Sir" or "Ma'am" wi
 
 ## Behaviour on Academy Grounds
 
-### No shouting or audible gestures.
-### No running except in conjunction with Leisure Arts courses, and under instructor supervision.
-### No guests without a faculty escort.
-### No intimate behaviour in open spaces or open chat. 
-### "Limits" of all participants must be respected at all times: please consult profiles before engaging in questionable activities with anyone else.
+ - No shouting or audible gestures.
+ - No running except in conjunction with Leisure Arts courses, and under instructor supervision.
+ - No guests without a faculty escort.
+ - No intimate behaviour in open spaces or open chat.  
+ - "Limits" of all participants must be respected at all times: please consult profiles before engaging in questionable activities with anyone else.
 
 ### Uniform Requirements
 
