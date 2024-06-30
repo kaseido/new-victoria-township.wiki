@@ -9,6 +9,14 @@ We encourage you to aim for a Victorian/Steampunk feel, but there's no pressure 
 
 ## [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
 
+Frost Academy RP is the heart of the New Victoria Township community. In addition to the main Academy building, Frost Academy RP takes place in the Administration Building, the Library, the Classroom Annex, the Extraordinary Science Building and Speedwell Botanical Library, the Observatory, the Orlova School of Ballet, the Grand Ballroom, the student boardinghouses and faculty houses, and the Frost Mansion. Of course, all the town facilities other than private spaces are available for open RP by Academy faculty and students.
+
+Positions on the faculty and among the student body are available by application, with courses beginning the first week of every month except December. Applications are available on the website or in the Administration Building. 
+
+To ensure compliance with the Linden Lab TOS and applicable law, all avatars must be visibly over 18 and all student avatars must roleplay as 18-24 year old human characters of conventional appearance. Faculty and staff, of course, are free to be ancient and decrepit! Applications will require substantial details of your character, including age and appearance. 
+
+The Frost Academy curriculum is built around real courses inworld. Student progression towards graduation is tracked in dossiers available to individual students on the website or in the Administration Building. Please see the Course Catalog for course descriptions and degree requirements. 
+
 ## Sootyside
 
 Dreadnought Road separates the Township _proper_ from the workers' quarter. While some of its residents claim to be "inventors" or "technologists," they all have either dirty fingernails or unmentionable diseases.
