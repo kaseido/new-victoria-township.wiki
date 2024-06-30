@@ -54,3 +54,5 @@ Students reasonably suspected of infractions for which sufficient proof cannot b
 The Frost Academy is a secular institution. We do not require membership in the Empire's established church, nor do we teach courses in religion. Students are welcome to such beliefs and practices as they choose, and are free to organize meetings and services off Academy grounds. 
 
 That said, of course, Our Sleeper of R'lyeh holds a special grip upon the heart of every Englishwoman. 
+
+May The Elder Gods Save The Queen. 
