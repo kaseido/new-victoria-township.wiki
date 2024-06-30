@@ -1,5 +1,14 @@
 # Roleplay
 
+## Avatars
+
+Guests are welcome to visit and explore! If you are not roleplaying, please do not interact in open chat with those who are. 
+
+To enter the sim, and to engage in roleplay, all avatars must be visibly over 18 and of conventional human appearance only. 
+
+Students at the Frost Academy must maintain profiles stating the age of their RP characters (anything between 18 and 24). 
+
+
 ## Conversation
 
 We aim to be a living community, and conversation is our foundation. We encourage text-chat interchanges that feel natural and real-time, rather than like a novelization. 
@@ -12,8 +21,6 @@ We encourage you to aim for a Victorian/Steampunk feel, but there's no pressure 
 Frost Academy RP is the heart of the New Victoria Township community. In addition to the main Academy building, Frost Academy RP takes place in the Administration Building, the Library, the Classroom Annex, the Extraordinary Science Building and Speedwell Botanical Library, the Observatory, the Orlova School of Ballet, the Grand Ballroom, the student boardinghouses and faculty houses, and the Frost Mansion. Of course, all the town facilities other than private spaces are available for open RP by Academy faculty and students.
 
 Positions on the faculty and among the student body are available by application, with courses beginning the first week of every month except December. Applications are available on the website or in the Administration Building. 
-
-To ensure compliance with the Linden Lab TOS and applicable law, all avatars must be visibly over 18 and all student avatars must roleplay as 18-24 year old human characters of conventional appearance. Faculty and staff, of course, are free to be ancient and decrepit! Applications will require substantial details of your character, including age and appearance. 
 
 The Frost Academy curriculum is built around real courses inworld. Student progression towards graduation is tracked in dossiers available to individual students on the website or in the Administration Building. Please see the Course Catalog for course descriptions and degree requirements. 
 
@@ -31,7 +38,7 @@ As always, all speech and actions must not violate the Linden Lab TOS, the New V
 
 Generally, anything that might take place in a Victorian Steampunk colony town is fine. Day-to-day interactions are strongly encouraged. 
 
-Non-residents are enthusiastically welcomed to join in IC open RP in public venues: come in character, or pick up a top hat and wing it. 
+Guests are enthusiastically welcomed to join in open RP in public venues: come in character, or pick up a free top hat and/or parasol and wing it. Those not roleplaying and those who are, are asked to take no notice of each other in open chat. 
 
 ## Dress and Behavior
 
@@ -41,11 +48,11 @@ Canon 1889 plus Steampunk: please avoid fashions from before canon-1814 or past 
 
 We have recommendations for a range of outfitters on the website and in the Orientation Building inworld. 
 
-We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion. 
+We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public. 
 
 ### Behavior
 
-Public behavior _must_ reflect Victorian manners, customs, and expectations (don't be vulgar). Private behavior stays private. 
+Public behavior _must_ reflect Victorian/Steampunk manners, customs, and expectations (don't be vulgar). Private behavior stays private. 
 
 ## Combat
 
@@ -61,4 +68,6 @@ GM-run events are application-only. Members of the community whose applications 
 
 ## Media and Communications Channels
 
-We encourage roleplay on the Discord RP channels (and use of the website for IC journals, letters home, and other writings). 
+We encourage roleplay on the Discord RP channels and use for IC journals, letters home, and photography. 
+
+Please see our Linktree for our social media sites.  
