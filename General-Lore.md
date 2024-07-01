@@ -13,8 +13,6 @@ Sootyside is a hotbed of lawlessness and revolutionary settlement. It is even ru
 
 However, the various enterprises there _are_ in need of labor, of both the horizontal and vertical sorts. Applications are available on the website and from the Job Board in the Orientation Building. 
 
-## [Roleplay](https://github.com/kaseido/new-victoria-township/wiki/Roleplay)
-
 ## Magic
 
 Magic, of the Harry Potter or Dungeons and Dragons sort, does *not* exist. 
