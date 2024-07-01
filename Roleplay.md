@@ -42,8 +42,9 @@ is an OOC gallery of SL photography, open to the public, and holding occasional 
 
 Please do not RP with OOC guests. 
 
+## IC (In-Character, or Roleplay) Environments
 
-## [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
+### [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
 
 The Frost Academy maintains extensive facilities across town.
 
@@ -51,7 +52,7 @@ Positions on the faculty and among the student body are available by application
 
 The Frost Academy curriculum is built around real courses inworld. Please see the Course Catalog for course descriptions. 
 
-## Sootyside
+### Sootyside
 
 Dreadnought Road separates the Township _proper_ from the workers' quarter. While some of its residents claim to be "inventors" or "technologists," they all have either dirty fingernails or unmentionable diseases.
 
@@ -59,11 +60,11 @@ Sootyside is a hotbed of lawlessness and revolutionary settlement. It is even ru
 
 However, the various enterprises there _are_ in need of labor, of both the horizontal and vertical sorts. Applications are available inworld and in the Welcome Center (though out of the view of those of a more delicate nature). 
 
-## SKY FORTRESS ALBION!
+### SKY FORTRESS ALBION!
 
 Currently, SKY FORTRESS ALBION! is an open-rp zone. 
 
-## Open RP
+### Open RP
 
 As always, all speech and actions must not violate the Linden Lab TOS, the New Victoria Township TOS, or expectations of decent human behavior. In order to ensure safety and fun, the Moderators freely swing the banhammer, particularly against errant visitors. 
 
