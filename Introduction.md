@@ -46,9 +46,11 @@ If you have a character concept that’s plausible in a late Victorian/Steampunk
 
 We’re starting with two zones of roleplay: 
 
-•	Miss Frost’s Academy for Young Ladies of Distinction, and
+•	Miss Frost’s Academy for Young Ladies of Distinction,
 
-•	Sootyside, the industrial/working class community
+•	Sootyside, the industrial/working class community, and
+
+* SKY FORTRESS ALBION! 
 
 Miss Frost’s Academy encompasses students (young ladies 18-24), faculty, researchers, and staff (who may be of any age and background). We have a ballet school, art museum, library, observatory, botanical gardens, and Extraordinary Science facility, along with faculty housing and student boardinghouses. 
 
