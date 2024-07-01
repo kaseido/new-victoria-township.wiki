@@ -80,7 +80,7 @@ There's lots of period costume drama out there: just beware, we're post-crinolin
 
 We have also drawn on:
 - Warehouse 13 (*our* HG Wells is named Helena, and we ship Wells-Bering hard)
-- the X-Men comics (why *is* there an Essex Street by the Extraordinary Science Building?!)
+- the X-Men comics (why *is* there an Essex Street by the Extraordinary Science Building, and yes, _that_ Frost family)
 - pre-reboot Tomb Raider (the Croft family appears in The Quandry Chronicles and may appear in town)
 - Space: 1889 and Space: 1889 After (if you're a fan, or curious, talk to The GM)
 - the Dynamite Dejah Thoris and John Carter of Mars comics (The GM has had a lifelong crush)
