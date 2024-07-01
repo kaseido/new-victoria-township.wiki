@@ -4,7 +4,7 @@
 
 Guests are welcome to visit and explore! If you are not roleplaying, please do not interact in open chat with those who are. 
 
-To enter the sim, and to engage in roleplay, all avatars must be visibly over 18 and of conventional human appearance only. 
+To enter the sim, and to engage in roleplay, all avatars must be visibly over 18 and of conventional human appearance only: the only exception is for those with technological prosthetics, and automatons or dollies.  
 
 Students at the Frost Academy must maintain profiles stating the age of their RP characters (anything between 18 and 24). 
 
@@ -50,6 +50,10 @@ Sootyside is a hotbed of lawlessness and revolutionary settlement. It is even ru
 
 However, the various enterprises there _are_ in need of labor, of both the horizontal and vertical sorts. Applications are available inworld and in the Orientation Building (though out of the view of those of a more delicate nature). 
 
+## SKY FORTRESS ALBION!
+
+Currently, SKY FORTRESS ALBION! is an open-rp zone. 
+
 ## Open RP
 
 As always, all speech and actions must not violate the Linden Lab TOS, the New Victoria Township TOS, or expectations of decent human behavior. In order to ensure safety and fun, the Moderators freely swing the banhammer, particularly against errant visitors. 
@@ -70,7 +74,11 @@ We recognize current trends in Minoan-inspired steampunk attire. We are an adult
 
 ### Behavior
 
-Public behavior _must_ reflect Victorian/Steampunk manners, customs, and expectations (don't be vulgar). Private behavior stays private. 
+Please be polite and well-mannered at all times. "But it's historically accurate!" is no defense to racism, sexism, homophobia, or other impolite expressions. We have zero tolerance in this area. 
+
+Private behavior stays private. 
+
+Similarly, we *seriously* don't care what's in your pants: those identifying as young ladies will be treated as such in all circumstances. 
 
 ## Combat
 
