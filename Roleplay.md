@@ -40,11 +40,11 @@ Please do not RP with OOC guests.
 
 ## [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
 
-In addition to the main Academy building, Frost Academy RP takes place in the Administration Building, the Library, the Classroom Annex, the Extraordinary Science Building and Speedwell Botanical Library, the Observatory, the Orlova School of Ballet, the student boardinghouses and faculty houses, and the Frost Mansion. Of course, all the town facilities other than private spaces are available for open RP by Academy faculty and students.
+The Frost Academy maintains extensive facilities across town.
 
-Positions on the faculty and among the student body are available by application, with courses beginning the first week of every month except December. Applications are available on the website or in the Administration Building. 
+Positions on the faculty and among the student body are available by application, with courses beginning the first week of every month except December. Applications are available on the website, in the Welcome Center, and in the Academy's Administration Building. 
 
-The Frost Academy curriculum is built around real courses inworld. Please see the Course Catalog for course descriptions and degree requirements. 
+The Frost Academy curriculum is built around real courses inworld. Please see the Course Catalog for course descriptions. 
 
 ## Sootyside
 
@@ -52,7 +52,7 @@ Dreadnought Road separates the Township _proper_ from the workers' quarter. Whil
 
 Sootyside is a hotbed of lawlessness and revolutionary settlement. It is even rumored that their neighborhood pub is named after a legendary destroyer of honest gentlemen's property! Imagine! 
 
-However, the various enterprises there _are_ in need of labor, of both the horizontal and vertical sorts. Applications are available inworld and in the Orientation Building (though out of the view of those of a more delicate nature). 
+However, the various enterprises there _are_ in need of labor, of both the horizontal and vertical sorts. Applications are available inworld and in the Welcome Center (though out of the view of those of a more delicate nature). 
 
 ## SKY FORTRESS ALBION!
 
