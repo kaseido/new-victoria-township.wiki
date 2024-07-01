@@ -76,13 +76,14 @@ Guests are enthusiastically welcomed to join in open RP in public venues: come i
 
 ### Dress
 
-Canon 1889 plus Steampunk: please avoid fashions from before canon-1814 or past canon-1914.
+Guests may join in open RP by wearing a free top hat and/or parasol provided in the Welcome Center. 
+
+For community members, dress is canon 1889 plus Steampunk: please, no fashions from before canon-1814 or past canon-1914.
 
 We have recommendations for a range of outfitters on the website and in the Orientation Building inworld. 
 
 We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public. 
 
-Guests wishing to try their hand at RP may pick up a free top hat and/or parasol in the Welcome Center. Wearing either signifies your openness to engage in RP. 
 
 ### Behavior
 
@@ -90,7 +91,9 @@ Please be polite and well-mannered at all times. "But it's historically accurate
 
 Private behavior stays private. 
 
-Similarly, we *seriously* don't care what's in your pants: those identifying as young ladies will be treated as such in all circumstances. 
+Similarly, we *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
+
+* Except you. Yes, you! You're awfully cute - may we buy you a drink? 
 
 ## Combat
 
