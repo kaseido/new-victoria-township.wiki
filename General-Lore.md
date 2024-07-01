@@ -21,7 +21,7 @@ Magic, of the Harry Potter or Dungeons and Dragons sort, does *not* exist.
 
 The occult and spiritualism are of great interest to the Victorians: divination, seances, and secret occult societies are commonplace. 
 
-The British Empire's established religion is The Church of the Elder Gods: a temple occupies the island's highest point. 
+The British Empire's established religion is The Church of the Elder Gods: a temple occupies the island's highest point. Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn, and Elder Gods Save The Queen!
 
 ## Technology
 
