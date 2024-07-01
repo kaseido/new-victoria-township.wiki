@@ -15,6 +15,12 @@ For students who have yet to complete LADY 101, a curtsy and "Sir" or "Ma'am" wi
  - No intimate behaviour in open spaces or open chat.  
  - "Limits" of all participants must be respected at all times: please consult profiles before engaging in questionable activities with anyone else.
 
+### Grooming and Appearance
+
+If you are awake, your hair is *up.* No exceptions. 
+
+Soap and water are the finest treatments for a young lady's complexion. Makeup is prohibited, though the Headmistress may make exceptions for formal evening events. 
+
 ### Uniform Requirements
 
 Students must be in proper uniform at all times during Academy events and in Academy facilities, other than their own boardinghouses. Athletic and sporting uniforms must be worn for their appropriate purposes, and may not be worn outside the relevant facilities. 
@@ -39,7 +45,7 @@ Proof of membership in at least one is required for graduation in the Major in A
 
 A chart of infractions and their respective punishments will be posted within the Academy and on the website. The chart is absolutely _not_ to be used for "bingo," or as any sort of challenge.  
 
-For those choosing either verbal chastisement or corporal punishment, you may request a specific faculty member, and choose a private or public venue. Please do not make requests of faculty who have not indicated their availability for the activity in question. 
+In many cases, the miscreant may choose between verbal and corporal chastisement, and whether punishment will be carried out in public or in private. The Headmistress will administer all punishments, though another faculty member may be substituted with the consent of all concerned.  
 
 Students reasonably suspected of infractions for which sufficient proof cannot be provided will be offered a place in the Major in the Applied Intelligencer Arts. 
 
