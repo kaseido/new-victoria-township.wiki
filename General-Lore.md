@@ -15,7 +15,7 @@ However, the various enterprises there _are_ in need of labor, of both the horiz
 
 ## [Roleplay](https://github.com/kaseido/new-victoria-township/wiki/Roleplay)
 
-## Technology and Magic
+## Magic
 
 Magic, of the Harry Potter or Dungeons and Dragons sort, does *not* exist. 
 
@@ -23,7 +23,13 @@ The occult and spiritualism are of great interest to the Victorians: divination,
 
 The British Empire's established religion is The Church of the Elder Gods: a temple occupies the island's highest point. 
 
+## Technology
+
 Technology is more advanced than in canon-1889: feel free to draw on anything up through dieselpunk, but not beyond: no atomic power, spaceships, electronic computers, cell phones, etc. 
+
+Mechanical laborers - of the industrial, domestic, and intimate sorts - are commonplace, thanks to the Geo. Mersey's Marvelous Mechanicals factory and retail outlet. 
+
+Steam-powered prosthetics are often seen, though replacement of healthy body parts with mechanicals is considered distasteful and ungods-ly. 
 
 
 ## Time Travel and Parallel Universes
@@ -33,8 +39,12 @@ The Temporal Prime Directive is _strictly_ enforced.
 
 Do not call down upon us agents of either the [Department of Temporal Investigations](https://memory-alpha.fandom.com/wiki/Department_of_Temporal_Investigations) or the [Time Variance Authority](https://marvelcinematicuniverse.fandom.com/wiki/Time_Variance_Authority). 
 
+Time travel is not generally believed to exist; however, Tyrell's Technological Treasures sources their goods from *somewhere.* 
+
+Characters may be from other times or parallel worlds (e.g., other fictional Victorian worlds), but must be absolutely discreet in referring to their origins, or time agents *will* intervene, perhaps lethally. 
+
 ## Space Travel
-Absolutely does not exist until established in The Quandry Chronicles, Book Three
+Absolutely does not exist until established in The Quandry Chronicles, Book Three. 
 
 ## Fashion
 Canon 1889 plus Steampunk: nothing before canon-1814 or past canon-1914.
@@ -64,3 +74,6 @@ We have also drawn on:
 ### pre-reboot Tomb Raider
 ### Star Trek
 ### the Marvel Cinematic Universe
+### Space: 1889 and Space: 1889 After
+### the Dynamite Dejah Thoris and John Carter of Mars comics
+### Lady Mechanica
