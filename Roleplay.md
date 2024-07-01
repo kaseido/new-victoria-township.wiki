@@ -1,6 +1,10 @@
 # Roleplay
 
-Guests are welcome to visit and explore! If you are not roleplaying, please do not interact in open chat with those who are. 
+Guests are welcome to visit and explore! 
+
+Guests wishing to try their hand at RP may pick up a free top hat and/or parasol in the Welcome Center. Wearing either signifies your openness to engage in RP. 
+
+If you are not roleplaying, please do not interact in open chat with those who are. 
 
 
 ## Avatar Appearance
