@@ -5,6 +5,7 @@
 ### The Crimson Alcove
 ### [Aviv's shop]
 ### Tyrell's Technological Treasures
+### Geo. Mersey's Marvelous Mechanicals - Factory
 ### The Lady Ludd Pub
 
 # Township
@@ -14,6 +15,7 @@
 ### [The Curiosity Club](https://github.com/kaseido/new-victoria-township/wiki/The-Curiosity-Club)
 ### Enoch's Hammer Brewpub
 ### Ravenwood Inn
+### Geo. Mersey's Marvelous Mechanicals - Shop
 ### Parasol Park
 
 # SKY FORTRESS ALBION!
