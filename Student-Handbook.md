@@ -5,7 +5,7 @@
 
 Students will use proper forms of address to faculty and staff at all times. 
 
-For students who have yet to complete LADY 101, a curtsy and "Sir" or "Ma'am" will do. For all other students, use of improper forms of address is an Infraction, with punishments of varying severity based on the egregiousness of the offence (e.g., calling Countess Dysart "hey you" will be punished more severely than calling Professor Quandrii "Miss" instead of "Professor.") 
+For students who have yet to complete LADY 101, a curtsy and "Sir" or "Ma'am" will do. For all other students, use of improper forms of address is an Infraction, with punishments of varying severity based on the egregiousness of the offence (e.g., calling Countess Dysart "hey you" will be punished more severely than calling Professor Quandry "Miss" instead of "Professor.") 
 
 ## Behaviour on Academy Grounds
 
