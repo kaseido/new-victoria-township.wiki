@@ -76,6 +76,8 @@ We have recommendations for a range of outfitters on the website and in the Orie
 
 We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public. 
 
+Guests wishing to try their hand at RP may pick up a free top hat and/or parasol in the Welcome Center. Wearing either signifies your openness to engage in RP. 
+
 ### Behavior
 
 Please be polite and well-mannered at all times. "But it's historically accurate!" is no defense to racism, sexism, homophobia, or other impolite expressions. We have zero tolerance in this area. 
