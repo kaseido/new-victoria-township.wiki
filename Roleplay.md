@@ -1,6 +1,6 @@
 # Roleplay
 
-## Avatars
+## Avatar Appearance
 
 Guests are welcome to visit and explore! If you are not roleplaying, please do not interact in open chat with those who are. 
 
