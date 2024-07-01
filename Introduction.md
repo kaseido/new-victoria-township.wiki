@@ -44,7 +44,7 @@ If you have a character concept that’s plausible in a late Victorian/Steampunk
 •	things we don’t have the resources to properly support just yet
 
 
-We’re starting with two zones of roleplay: 
+We’re starting with three zones of roleplay: 
 
 * Miss Frost’s Academy for Young Ladies of Distinction,
 
