@@ -29,7 +29,9 @@ hosts both IC ("In-Character") and OOC events.
 
 IC courses in Leisure Arts are held here, as are registered duels. 
 
-OOC events include a range of equestrian events, En Garde fencing, Unity Maxim archery and pistol target practice. The Lighthouse is an OOC gallery of SL photography, open to the public, and holding occasional OOC receptions.  
+OOC events include a range of equestrian events, En Garde fencing, Unity Maxim archery and pistol target practice. 
+
+The Lighthouse is an OOC gallery of SL photography, open to the public, and holding occasional OOC receptions.  
 
 Please do not RP with OOC guests. 
 
