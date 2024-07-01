@@ -58,22 +58,29 @@ We welcome you to draw on fiction set in the late Victorian era in imagining you
 Please, no canon characters, historical persons, or tedious Mary Sues. 
 
 Sources include:
-### Arthur Conan Doyle
-### Rudyard Kipling
-### Jules Verne
-### H.Rider Haggard
-### H.P. Lovecraft
-### Edgar Rice Burroughs
-### H.G. Wells
-### Gail Carriger
-### Alan Moore
+- Arthur Conan Doyle
+- Rudyard Kipling
+- Jules Verne
+- H.Rider Haggard
+- H.P. Lovecraft
+- Edgar Rice Burroughs
+-  H.G. Wells
+-  Gail Carriger
+-  Alan Moore
+
+For visual reference, we recommend
+ - the Guy Ritchie Sherlock Holmes movies (very, very strongly)
+ - The League of Extraordinary Gentlemen (the movie is terrible but a guilty pleasure)
+ - Wild, Wild West
+ - Lady Mechanica comics
+ - Age of Innocence (bustle heaven, and an archery scene we've modeled Stalky Field after)
+
+There's lots of period costume drama out there: just beware, we're post-crinoline (no giant hoop skirts)
+
 
 We have also drawn on:
-### Warehouse 13
-### the X-Men comics
-### pre-reboot Tomb Raider
-### Star Trek
-### the Marvel Cinematic Universe
-### Space: 1889 and Space: 1889 After
-### the Dynamite Dejah Thoris and John Carter of Mars comics
-### Lady Mechanica
+- Warehouse 13 (*our* HG Wells is named Helena, and we ship Wells-Bering hard)
+- the X-Men comics (why *is* there an Essex Street by the Extraordinary Science Building?!)
+- pre-reboot Tomb Raider (the Croft family appears in The Quandry Chronicles and may appear in town)
+- Space: 1889 and Space: 1889 After (if you're a fan, or curious, talk to The GM)
+- the Dynamite Dejah Thoris and John Carter of Mars comics (The GM has had a lifelong crush)
