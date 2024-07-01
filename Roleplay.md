@@ -1,8 +1,9 @@
 # Roleplay
 
-## Avatar Appearance
-
 Guests are welcome to visit and explore! If you are not roleplaying, please do not interact in open chat with those who are. 
+
+
+## Avatar Appearance
 
 To enter the sim, and to engage in roleplay, all avatars must be visibly over 18 and of conventional human appearance only: the only exception is for those with technological prosthetics, and automatons or dollies.  
 
