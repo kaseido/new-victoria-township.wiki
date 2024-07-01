@@ -99,6 +99,12 @@ We do support the Unity Maxim system for weaponry. Non-consensual combat is stri
 
 Challenges to duel must be registered with the Governor, who will oversee the customary negotiations as to time, rules, and weapons. All duels must be held at Stalky Field. 
 
+## Alts
+
+We welcome roleplay alts! 
+
+HOWEVER, members of the community MUST disclose their alts in an entry on their Picks tab, and on the tab of each of their alts. While we love story drama, we're not going to deal with the sort of llama-drama that comes from undisclosed alts. 
+
 ## GM-Run Events
 
 GM-run events are application-only. Members of the community whose applications have previously been accepted are welcome to submit only a short note detailing the desired nature of their participation in an event. 
