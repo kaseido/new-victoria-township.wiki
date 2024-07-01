@@ -31,7 +31,9 @@ IC courses in Leisure Arts are held here, as are registered duels.
 
 OOC events include a range of equestrian events, En Garde fencing, Unity Maxim archery and pistol target practice. 
 
-The Lighthouse is an OOC gallery of SL photography, open to the public, and holding occasional OOC receptions.  
+### The Lighthouse 
+
+is an OOC gallery of SL photography, open to the public, and holding occasional OOC receptions. When receptions are scheduled, a teleport pad to The Lighthouse will be temporarily set up outside the Welcome Center. 
 
 Please do not RP with OOC guests. 
 
