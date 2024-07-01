@@ -17,7 +17,7 @@ We encourage you to aim for a Victorian/Steampunk feel, but there's no pressure 
 
 * We are told that offering a cash bounty for the heads of para-RP'ers is unduly bloodthirsty, unladylike, and shows insufficient faith in the powers of free-market solutions. 
 
-## OOC Environments
+## OOC Environments ("Out of Character" - you can be your contemporary self here)
 
 ### The Dreadnought 
 
@@ -25,7 +25,7 @@ is an OOC DJ dance club: contemporary attire is welcome.
 
 ### Stalky Field 
 
-hosts both IC and OOC events.
+hosts both IC ("In-Character") and OOC events.
 
 IC courses in Leisure Arts are held here, as are registered duels. 
 
