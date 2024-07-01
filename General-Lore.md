@@ -1,6 +1,3 @@
-# Lore That Is General
-
-
 ## Establishment of the Township
 In the mid-1880s, shares were sold in a venture to establish New Victoria Township in the remote Kasiopeia Isles. Various devotees of the Goddess of Fortune signed on, gambling in hopes of a better, different, or simply distant life. 
 
@@ -18,22 +15,33 @@ However, the various enterprises there _are_ in need of labor, of both the horiz
 
 ## [Roleplay](https://github.com/kaseido/new-victoria-township/wiki/Roleplay)
 
-## Technology
-(No good defining limits yet. Steam or retro-future versions of contemporary tech probably ok, actual post-dieselpunk technology not. Need to clarify)
+## Technology and Magic
+
+Magic, of the Harry Potter or Dungeons and Dragons sort, does *not* exist. 
+
+The occult and spiritualism are of great interest to the Victorians: divination, seances, and secret occult societies are commonplace. 
+
+The British Empire's established religion is The Church of the Elder Gods: a temple occupies the island's highest point. 
+
+Technology is more advanced than in canon-1889: feel free to draw on anything up through dieselpunk, but not beyond: no atomic power, spaceships, electronic computers, cell phones, etc. 
+
+
 ## Time Travel and Parallel Universes
 The Temporal Prime Directive is _strictly_ enforced.
 
 (This is an OOC rule: RP conversation about the present day is a hard no. Discussion of other fictional worlds is a somewhat rubbery no).
 
 Do not call down upon us agents of either the [Department of Temporal Investigations](https://memory-alpha.fandom.com/wiki/Department_of_Temporal_Investigations) or the [Time Variance Authority](https://marvelcinematicuniverse.fandom.com/wiki/Time_Variance_Authority). 
+
 ## Space Travel
-Absolutely does not exist until The Quandry Chronicles, Book Three
+Absolutely does not exist until established in The Quandry Chronicles, Book Three
+
 ## Fashion
 Canon 1889 plus Steampunk: nothing before canon-1814 or past canon-1914.
 
 We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public.
  
-## Fiction
+## Fiction and Backstory Material
 
 We welcome you to draw on fiction set in the late Victorian era in imagining your characters (subject to our rules, of course): 
 
