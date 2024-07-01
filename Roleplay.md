@@ -105,6 +105,8 @@ We welcome roleplay alts!
 
 HOWEVER, members of the community MUST disclose their alts in an entry on their Picks tab, and on the tab of each of their alts. While we love story drama, we're not going to deal with the sort of llama-drama that comes from undisclosed alts. 
 
+For application requirements, alts are of course treated as new characters. We do not grandfather *anybody* in, under any circumstances. 
+
 ## GM-Run Events
 
 GM-run events are application-only. Members of the community whose applications have previously been accepted are welcome to submit only a short note detailing the desired nature of their participation in an event. 
