@@ -46,9 +46,9 @@ For everyone else, here are some recommendations for starter outfits, from some 
 ## For the ladies:
 * For those who prefer steampunk to Victorian, there's no better source than Pixel Box. We recommend [The Relic Nocturnes](https://marketplace.secondlife.com/p/PIXEL-BOX-Steampunk-The-Relic-Nocturnes-Outfit/24294896) - and yes, the bare torso option is welcome!
 * [This Pixel Box outfit](https://marketplace.secondlife.com/p/PIXEL-BOX-Steampunk-Librarian-Outfit/20134821) provides a bit more coverage.
-* [The Grasshopper St. 1874 Day Dress](https://marketplace.secondlife.com/p/Grasshopper-St-1874-Day-Dress-Maitreya/24742045) has one of SL's best bustles
+* [The Grasshopper St. 1874 Day Dress](https://marketplace.secondlife.com/p/Grasshopper-St-1874-Day-Dress-Maitreya/24742045) has one of SL's best bustles.
 * Your humble GM is a huge fan of the [Grasshopper St. Lucille Afternoon Dress](https://marketplace.secondlife.com/p/Grasshopper-St-Lucile-Afternoon-Dress-Maitreya/25354885), which she has labeled in inventory as "Cleavage Explosion!" Just so you know. 
-* [The C&F Millicent Victorian Outfit](https://marketplace.secondlife.com/p/CF-Millicent-Victorian-Outfit-BUNDLE-3-Rust/25680370) is a wonderful all-purpose choice
+* [The C&F Millicent Victorian Outfit](https://marketplace.secondlife.com/p/CF-Millicent-Victorian-Outfit-BUNDLE-3-Rust/25680370) is a wonderful all-purpose choice.
 * [The C&F Emily in Summer Outfit](https://marketplace.secondlife.com/p/CF-Millicent-Victorian-Outfit-BUNDLE-3-Rust/25680370) highlights C&F's superb hats and parasols, available separately. 
 * For those of you in domestic service, we suggest [Zan's New Maid Dress](https://marketplace.secondlife.com/p/Zans-new-maid-dress/16041405). Miss Frost notes the shorter-skirt option!
 
