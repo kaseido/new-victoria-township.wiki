@@ -1,3 +1,37 @@
+# General Expectations
+
+## Avatar Appearance
+
+To enter the sim, and to engage in roleplay, all avatars must be visibly over 18 and of conventional human appearance only: the only exception is for those with technological prosthetics, and automatons or dollies.  
+
+Students at the Frost Academy must present as femme/female in their public appearance.  
+
+## Dress and Behavior
+
+### Dress
+
+Guests may join in open RP by wearing a free top hat and/or parasol provided in the Welcome Center. 
+
+For community members, dress is canon 1889 plus Steampunk: please, no fashions from before canon-1814 or past canon-1914.
+
+We have recommendations for a range of outfitters on the website and in the Orientation Building inworld. 
+
+We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public. 
+
+
+### Behavior
+
+Please be polite and well-mannered at all times. "But it's historically accurate!" is no defense to racism, sexism, homophobia, or other impolite expressions. We have zero tolerance in this area. 
+
+Private behavior stays private. 
+
+Similarly, we *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
+
+* Except you. Yes, you! You're awfully cute - may we buy you a drink? 
+
+
+
+
 # Roleplay
 
 Guests are welcome to visit and explore! 
@@ -7,11 +41,7 @@ Guests wishing to try their hand at RP may pick up a free top hat and/or parasol
 If you are not roleplaying, please do not interact in open chat with those who are. 
 
 
-## Avatar Appearance
 
-To enter the sim, and to engage in roleplay, all avatars must be visibly over 18 and of conventional human appearance only: the only exception is for those with technological prosthetics, and automatons or dollies.  
-
-Students at the Frost Academy must maintain profiles stating the age of their RP characters (anything between 18 and 24). 
 
 
 ## Conversation
@@ -72,28 +102,7 @@ Generally, anything that might take place in a Victorian Steampunk colony town i
 
 Guests are enthusiastically welcomed to join in open RP in public venues: come in character, or pick up a free top hat and/or parasol and wing it. Those not roleplaying and those who are, are asked to take no notice of each other in open chat. 
 
-## Dress and Behavior
 
-### Dress
-
-Guests may join in open RP by wearing a free top hat and/or parasol provided in the Welcome Center. 
-
-For community members, dress is canon 1889 plus Steampunk: please, no fashions from before canon-1814 or past canon-1914.
-
-We have recommendations for a range of outfitters on the website and in the Orientation Building inworld. 
-
-We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public. 
-
-
-### Behavior
-
-Please be polite and well-mannered at all times. "But it's historically accurate!" is no defense to racism, sexism, homophobia, or other impolite expressions. We have zero tolerance in this area. 
-
-Private behavior stays private. 
-
-Similarly, we *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
-
-* Except you. Yes, you! You're awfully cute - may we buy you a drink? 
 
 ## Combat
 
