@@ -2,7 +2,7 @@
 
 ## Avatar Appearance
 
-To enter the sim, and to engage in roleplay, all avatars must be visibly over 18 and of conventional human appearance only: the only exception is for those with technological prosthetics, and automatons or dollies.  
+To enter the sim, and to engage in roleplay, all avatars must be visibly over 18.  
 
 Students at the Frost Academy must present as femme/female in their public appearance.  
 
