@@ -23,6 +23,8 @@ We recognize current trends in Minoan-inspired steampunk attire. We are an adult
 
 Please be polite and well-mannered at all times. "But it's historically accurate!" is no defense to racism, sexism, homophobia, or other impolite expressions. We have zero tolerance in this area. 
 
+If you need to be AFK for more than a moment, please ensure you're tucked away somewhere, so you don't break immersion or have people tripping over you. 
+
 Private behavior stays private. 
 
 Similarly, we *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
