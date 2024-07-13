@@ -117,21 +117,22 @@ However, the various enterprises there _are_ in need of labor, of both the horiz
 
 Currently, SKY FORTRESS ALBION! is an open-rp zone. 
 
+
+
+
+
+
 ### Open RP
 
-As always, all speech and actions must not violate the Linden Lab TOS, the New Victoria Township TOS, or expectations of decent human behavior. In order to ensure safety and fun, the Moderators freely swing the banhammer, particularly against errant visitors. 
-
-Generally, anything that might take place in a Victorian Steampunk colony town is fine. Day-to-day interactions are strongly encouraged. 
+Day-to-day interactions in public are strongly encouraged. Generally, anything that might take place in a Victorian Steampunk colony town is welcome. This does mean, however, that elements from *other* genres are not welcome: no futuristic sci-fi, no fantasy.  
 
 Guests are enthusiastically welcomed to join in open RP in public venues: come in character, or pick up a free top hat and/or parasol and wing it. Those not roleplaying and those who are, are asked to take no notice of each other in open chat. 
-
-
 
 ## Combat
 
 We don't require meters or HUDs.
 
-We do support the Unity Maxim system for weaponry. Non-consensual combat is strictly prohibited, as is non-consensual lethality. Should you consent, we are confident that someone will be available to arrange your demise. 
+Non-consensual combat is strictly prohibited, as is non-consensual lethality. Should you consent, we are confident that someone will be available to arrange your demise. 
 
 Challenges to duel must be registered with the Governor, who will oversee the customary negotiations as to time, rules, and weapons. All duels must be held at Stalky Field. 
 
