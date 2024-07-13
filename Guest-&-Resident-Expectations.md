@@ -21,7 +21,17 @@ We recognize current trends in Minoan-inspired steampunk attire. We are an adult
 
 ### Behavior
 
-Please be polite and well-mannered at all times. "But it's historically accurate!" is no defense to racism, sexism, homophobia, or other impolite expressions. We have zero tolerance in this area. 
+### Conversation 
+
+Please be polite and well-mannered at all times. "But it's historically accurate!" is no defense for harassment, bullying, sexual harassment, or hate speech of any kind. We have zero tolerance for acism, homophobia, transphobia, sexism or any similar form of abusive or discriminatory language.
+
+Please do not discuss RL issues of a public nature in open chat. 
+
+
+
+
+
+
 
 If you need to be AFK for more than a moment, please ensure you're tucked away somewhere, so you don't break immersion or have people tripping over you. If you have been AFK for more than a bio break or equivalent, we may remove you from the sim. 
 
@@ -31,7 +41,9 @@ Similarly, we *seriously* don't care what's in your pants*: those identifying as
 
 * Except you. Yes, you! You're awfully cute - may we buy you a drink? 
 
-Please do not use audible gestures, except applause for live performers and similar events. 
+ Please do not make use of gestures, walkers, loud RLV gear, pregnancy bellies, or other items outputting to local chat, *especially* loud gestures which break immersion. 
+
+
 
 
 # Roleplay
