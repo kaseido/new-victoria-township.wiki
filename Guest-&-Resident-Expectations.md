@@ -31,7 +31,7 @@ Similarly, we *seriously* don't care what's in your pants*: those identifying as
 
 * Except you. Yes, you! You're awfully cute - may we buy you a drink? 
 
-
+Please do not use audible gestures, except applause for live performers and similar events. 
 
 
 # Roleplay
