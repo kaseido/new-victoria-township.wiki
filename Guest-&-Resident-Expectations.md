@@ -21,6 +21,10 @@ We recognize current trends in Minoan-inspired steampunk attire. We are an adult
 
 ### Behavior
 
+Roleplay in our community is not moderated. Please resolve in-character issues with other player characters in-character: the Managers will not intervene in IC disputes. 
+
+The Managers will not mediate or arbitrate out-of-character disputes: we will only intervene for violations of our rules and serious deviations from our lore. 
+
 ### Conversation 
 
 Please be polite and well-mannered at all times. "But it's historically accurate!" is no defense for harassment, bullying, sexual harassment, or hate speech of any kind. We have zero tolerance for acism, homophobia, transphobia, sexism or any similar form of abusive or discriminatory language.
