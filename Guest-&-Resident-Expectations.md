@@ -6,9 +6,7 @@ To enter the sim, and to engage in roleplay, all avatars must be visibly over 18
 
 Students at the Frost Academy must present as femme/female in their public appearance.  
 
-## Dress and Behavior
-
-### Dress
+## Dress
 
 Guests may join in open RP by wearing a free top hat and/or parasol provided in the Welcome Center. 
 
@@ -19,15 +17,22 @@ We have recommendations for a range of outfitters on the website and in the Orie
 We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public. 
 
 
-### Behavior
+## Behavior
 
 Roleplay in our community is not moderated. Please resolve in-character issues with other player characters in-character: the Managers will not intervene in IC disputes. 
 
 The Managers will not mediate or arbitrate out-of-character disputes: we will only intervene for violations of our rules and serious deviations from our lore. 
 
+## Issues for the Managers
+
+If you need to bring an issue to the attention of the Managers, the best way to do it is to post to the Support channel on our Discord server. If you don't have access to Discord, please drop a notecard on any of the Managers. Please do not IM them expecting an immediate response: if they are inworld, they are likely already attending to other matters, but will respond as soon as they can. 
+
+Per above, the Managers do not involve themselves in disputes not involving violations of our rules or the Linden Lab TOS. 
+
+
 ### Conversation 
 
-Please be polite and well-mannered at all times. "But it's historically accurate!" is no defense for harassment, bullying, sexual harassment, or hate speech of any kind. We have zero tolerance for acism, homophobia, transphobia, sexism or any similar form of abusive or discriminatory language.
+Please be polite and well-mannered at all times. "But it's historically accurate!" is no defense for harassment, bullying, sexual harassment, or hate speech of any kind. We have zero tolerance for racism, homophobia, transphobia, sexism or any similar form of abusive or discriminatory language.
 
 Please do not discuss RL issues of a public nature in open chat. 
 
@@ -37,7 +42,7 @@ Please do not discuss RL issues of a public nature in open chat.
 
 
 
-If you need to be AFK for more than a moment, please ensure you're tucked away somewhere, so you don't break immersion or have people tripping over you. If you have been AFK for more than a bio break or equivalent, we may remove you from the sim. 
+If you need to be AFK for more than a moment, please ensure you're tucked away somewhere so you don't break immersion or have people tripping over you. If you have been AFK for more than a bio break or equivalent, we may remove you from the sim. 
 
 Private behavior stays private. 
 
