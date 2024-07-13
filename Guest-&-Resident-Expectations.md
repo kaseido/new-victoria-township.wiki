@@ -2,7 +2,7 @@
 
 ## Avatar Appearance
 
-To enter the sim, and to engage in roleplay, all avatars must be of humanoid appearance and size, and absolutely visibly over 18.  
+To enter the sim, and to engage in roleplay, all avatars must be of humanoid appearance and size, and visibly over 18.  
 
 Students at the Frost Academy must present as femme/female in their public appearance.  
 
