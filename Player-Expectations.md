@@ -75,5 +75,3 @@ The first concern of the Managers is the well-being of the community. We do not 
 ## Media and Communications Channels
 
 We encourage roleplay on the Discord RP channels and its use for IC journals, letters home, and photography. 
-
-Please see our Linktree for our social media sites.  
