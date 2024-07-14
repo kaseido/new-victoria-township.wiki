@@ -85,6 +85,6 @@ Much but not all of the Town Side of New Victoria Township is associated with th
 
 **SKY FORTRESS ALBION!** is an experimental facility hovering over the Township, home to a military contingent and the boffins who make things bubble, spark, and go boom. 
 
-At launch, we’re welcoming adult humanoid characters only, to ensure we fill out the Academy and Sootyside. In subsequent Phases, we’re hoping to include dollies and automatons, paranormal beings, and extraterrestrials – but we want to do so through participatory storylines for everybody, to make their inclusion an exciting event. So hold onto your vampire, fey, or High Martian characters for now – we have plans!
+At launch, we’re welcoming adult humanoid characters only, to ensure we fill out the Academy and Sootyside. In subsequent Phases, we hope to run plotlines introducing dollies and automatons, paranormal beings, and extraterrestrials – but we're not ready yet to make their inclusion a fun and meaningful event for the whole community. So please hold on to those character concepts!
 
 As to Phase Two, all we’re saying now is, “I have served. I will be of service.” :)
