@@ -68,7 +68,7 @@ GM-run events are application-only. Members of the community whose applications 
 
 ## Enforcement
 
-The first concern of the Managers is the well-being of the community. We do not claim to be reasonable, moderate, or democratic in its defence: we freely swing the banhammer for violations of civility. 
+The first concern of the Managers is the well-being of the community. We do not claim to be reasonable, moderate, or democratic in its defence: we freely swing the banhammer for willful violations of the rules. 
 
 ## Media and Communications Channels
 
