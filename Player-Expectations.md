@@ -8,6 +8,14 @@ We have recommendations for a range of outfitters on the website and in the Town
 
 We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public.  
 
+## Theme
+
+We are a Victorian Steampunk community. We run on the power of SCIENCE! as the Victorians understood it, in something very like the real world of 1889, but with more advanced and fanciful technology, running on principles familiar to the Victorians. This means, no contemporary technology and no magic: however, the Victorians had some very interesting beliefs in paganism, spiritualism, and so on that we do explore. 
+
+We are *not* historically accurate Victorians in all the awful ways. 
+
+Other genres of dress and roleplay, are, sadly, not welcome here. We love your flapper, space ranger, fairy, or Hogwarts student - just not here, please. 
+
 ## Public Manners
 
 Please be polite and well-mannered at all times. "But it's historically accurate!" is no defense for harassment, bullying, sexual harassment, or hate speech of any kind. We have zero tolerance for racism, homophobia, transphobia, sexism or any similar form of abusive or discriminatory language.
@@ -18,6 +26,8 @@ Please do not make excessive, distracting, or immersion-breaking use of gestures
 
 
 ## Conversation
+
+Day-to-day interactions in public are strongly encouraged: generally, anything that might take place in a Victorian Steampunk colony town is welcome. 
 
 We aim to be a living community, and conversation is our foundation. We encourage text-chat interchanges that feel natural and real-time, rather than like a novelization*. 
 
@@ -43,10 +53,6 @@ Private behavior stays private.
 Similarly, we *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
 
 * Except you. Yes, you! You're awfully cute - may we buy you a drink? 
-
-## Open RP
-
-Day-to-day interactions in public are strongly encouraged. Generally, anything that might take place in a Victorian Steampunk colony town is welcome. This does mean, however, that elements from *other* genres are *not* welcome: no futuristic sci-fi, no fantasy, no magic spells.  We may introduce paranormal elements later in a plotline, but until we do, we will not accommodate paranormal creatures. 
 
 ## Combat
 
