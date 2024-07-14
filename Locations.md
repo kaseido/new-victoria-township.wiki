@@ -2,7 +2,6 @@
 ### Tesla Wireless Power
 ### G. Aeon, Private Detective
 ### The Dreadnought
-### [Stables](https://github.com/kaseido/new-victoria-township/wiki/Stables)
 ### The Crimson Alcove
 ### [Aviv's shop]
 ### Tyrell's Technological Treasures
@@ -18,6 +17,10 @@
 ### Ravenwood Inn
 ### Geo. Mersey's Marvelous Mechanicals - Shop
 ### Parasol Park
+
+# Stalky Field
+
+# Mondegreen Island/Mondegreen Wood
 
 # SKY FORTRESS ALBION!
 
