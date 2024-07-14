@@ -58,7 +58,7 @@ For everyone else, here are some recommendations for starter outfits, from some 
 
 We’re starting small and manageable, with expansion plans in our back pocket. 
 
-_ New Victoria Township had its Grand Opening in August 1889. A new British colony in the remote Kasiopeia Isles, it was funded by a small group of early investors who arranged for the construction of a town nucleus. Subsequent rounds of financing are being solicited in London: should they be obtained, the town will expand and upgrade its facilities. _
+_New Victoria Township had its Grand Opening in August 1889. A new British colony in the remote Kasiopeia Isles, it was funded by a small group of early investors who arranged for the construction of a town nucleus. Subsequent rounds of financing are being solicited in London: should they be obtained, the town will expand and upgrade its facilities._
 
 _Governor Grantham is largely occupied on SKY FORTRESS ALBION!, the Empire's fully armed and operational battle station. The town has no mayor yet: Headmistress Frost keeps things running day-to-day._  
 
