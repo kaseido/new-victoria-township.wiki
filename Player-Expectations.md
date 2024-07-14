@@ -2,20 +2,13 @@
 
 ## Avatar Appearance
 
-Avatars must be humanoid and visibly over 18. Students at the Frost Academy must present as femme/female, 18-24, in their public appearance.  
+Avatars must be humanoid and visibly over 18. Students at the Frost Academy must present as femme/female, 18-24, in their public appearance. 
 
-## Behavior
+Required dress is canon 1889 plus Steampunk: please, no fashions from before canon-1814 or past canon-1914.
 
-Roleplay in our community is not moderated. Please resolve in-character issues with other player characters in-character: the Managers will not intervene in IC disputes. 
+We have recommendations for a range of outfitters on the website and in the Town Hall inworld. 
 
-The Managers will not mediate or arbitrate out-of-character disputes: we will only intervene for violations of our rules and serious deviations from our lore. 
-
-## Issues for the Managers
-
-If you need to bring an issue to the attention of the Managers, the best way to do it is to post to the Support channel on our Discord server. If you don't have access to Discord, please drop a notecard on any of the Managers. Please do not IM them expecting an immediate response: if they are inworld, they are likely already attending to other matters, but will respond as soon as they can. 
-
-Per above, the Managers do not involve themselves in disputes not involving violations of our rules or the Linden Lab TOS. 
-
+We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public.  
 
 ## Public Manners
 
@@ -34,18 +27,15 @@ We encourage you to aim for a Victorian/Steampunk feel, but there's no pressure 
 
 * We are told that offering a cash bounty for the heads of para-RP'ers is unduly bloodthirsty, unladylike, and shows insufficient faith in the powers of free-market solutions. 
 
+## Issues for the Managers
 
-## Dress
+Roleplay in our community is not moderated. Please resolve in-character issues with other player characters in-character: the Managers will not intervene in IC disputes. 
 
-For community members, dress is canon 1889 plus Steampunk: please, no fashions from before canon-1814 or past canon-1914.
+The Managers will not mediate or arbitrate out-of-character disputes: we will only intervene for violations of our rules and serious deviations from our lore. 
 
-We have recommendations for a range of outfitters on the website and in the Town Hall inworld. 
+If you need to bring an issue to the attention of the Managers, the best way to do it is to post to the Support channel on our Discord server. If you don't have access to Discord, please drop a notecard on any of the Managers. Please do not IM them expecting an immediate response: if they are inworld, they are likely already attending to other matters, but will respond as soon as they can. 
 
-We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public. 
-
-
-## AFK Loitering
-
+Per above, the Managers do not involve themselves in disputes not involving violations of our rules or the Linden Lab TOS. 
 
 
 ## In Private
@@ -58,7 +48,7 @@ Similarly, we *seriously* don't care what's in your pants*: those identifying as
 
 ## Open RP
 
-Day-to-day interactions in public are strongly encouraged. Generally, anything that might take place in a Victorian Steampunk colony town is welcome. This does mean, however, that elements from *other* genres are not welcome: no futuristic sci-fi, no fantasy.  
+Day-to-day interactions in public are strongly encouraged. Generally, anything that might take place in a Victorian Steampunk colony town is welcome. This does mean, however, that elements from *other* genres are *not* welcome: no futuristic sci-fi, no fantasy, no magic spells.  We may introduce paranormal elements later in a plotline, but until we do, we will not accommodate paranormal creatures. 
 
 ## Combat
 
