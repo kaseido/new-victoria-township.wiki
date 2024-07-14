@@ -1,7 +1,8 @@
 # [Introduction](https://github.com/kaseido/new-victoria-township/wiki/Introduction)
+# [Player Expectations](https://github.com/kaseido/new-victoria-township/wiki/Player-Expectations)
+# [For Our Non-Roleplay Guests](https://github.com/kaseido/new-victoria-township/wiki/For-Our-Non%E2%80%90Roleplay-Guests)
 # [Locations](https://github.com/kaseido/new-victoria-township/wiki/Locations)
 # [Residents](https://github.com/kaseido/new-victoria-township/wiki/Residents)
-# [Guest and Resident Expectations](https://github.com/kaseido/new-victoria-township/wiki/Guest-&-Resident-Expectations)
 # [General Lore](https://github.com/kaseido/new-victoria-township/wiki/General-Lore)
 # [Wickiverse Lore](https://github.com/kaseido/new-victoria-township/wiki/Wickiverse-Lore)
 
