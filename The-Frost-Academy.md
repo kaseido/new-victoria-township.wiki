@@ -18,10 +18,6 @@ Room 2 is often reserved for public events.
 
 This is where you may pick up applications for admission, enroll in courses, check your transcripts, and conduct other student business. 
 
-## The Classroom Annex
-
-This building is closed until needed.
-
 ## [The Orlova School of Ballet](https://github.com/kaseido/new-victoria-township/wiki/The-Orlova-School-of-Ballet)
 
 The upstairs facilities in this building are used for calisthenics classes. The ballet studio is closed pending the hiring of qualified faculty. 
