@@ -62,7 +62,7 @@ New Victoria Township had its Grand Opening in August 1889. A new British colony
 
 Governor Grantham is largely occupied on SKY FORTRESS ALBION!, the Empire's fully armed and operational battle station. The town has no mayor yet: Headmistress Frost keeps things running day-to-day.  
 
-We've got more, but that's all you need to know to get started! If you have a character concept that’s plausible in our late Victorian/Steampunk world, you’re good. Limitations come from:
+[We've got more](https://github.com/kaseido/new-victoria-township/wiki/General-Lore), but that's all you need to know to get started! If you have a character concept that’s plausible in our late Victorian/Steampunk world, you’re good. Limitations come from:
 
 •	our status as an Adult region
 
