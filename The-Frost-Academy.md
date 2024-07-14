@@ -51,15 +51,15 @@ The Speedwell Botanical Library is the location for field trips for classes in t
 
 ### [Miss Perspicacity Frost](https://github.com/kaseido/new-victoria-township/wiki/Perspicacity-Frost), Headmistress
 
+The Ladylike Arts
+
 The Intelligencer Arts
-
-Fashion
-
-Etiquette
 
 ### Professor Grace Aeon
 
 Leadership for Ladies
+
+The Public Woman
 
 ### [Professor Cassiopeia Quandry](https://github.com/kaseido/new-victoria-township/wiki/Cassiopeia-Quandry)
 
