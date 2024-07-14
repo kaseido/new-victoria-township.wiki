@@ -58,9 +58,11 @@ For everyone else, here are some recommendations for starter outfits, from some 
 
 We’re starting small and manageable, with expansion plans in our back pocket. 
 
-You don’t need to read a handbook of lore, or deal with fiddly game mechanics. No HUDs, no meters. 
+New Victoria Township had its Grand Opening in August 1889. A new British colony in the remote Kasiopeia Isles, it was funded by a small group of early investors who arranged for the construction of a town nucleus. Subsequent rounds of financing are being solicited in London: should they be obtained, the town will expand and upgrade its facilities. 
 
-If you have a character concept that’s plausible in a late Victorian/Steampunk world, you’re good. Limitations come from:
+Governor Grantham is largely occupied on SKY FORTRESS ALBION!, the Empire's fully armed and operational battle station. The town has no mayor yet: Headmistress Frost keeps things running day-to-day.  
+
+We've got more, but that's all you need to know to get started! If you have a character concept that’s plausible in our late Victorian/Steampunk world, you’re good. Limitations come from:
 
 •	our status as an Adult region
 
@@ -81,10 +83,10 @@ We’re starting with three zones of roleplay:
 
 Much but not all of the Town Side of New Victoria Township is associated with the Academy, but it’s also got shops, cafes, gentlemen’s and ladies’ clubs, a hotel and grand ballroom – all desperately in need of staffing! 
 
-**Sootyside** is home to stables, pubs, tech and occult shops, factories, warehouses, and a brothel. All adult characters are welcome to join in the union movement, gamble on illegal midnight horse races, experiment with unusual and dangerous technologies, and generally mock the snooty Townies. Miss Frost's students are *strictly prohibited* from crossing Dreadnought Road after dark!
+**Sootyside** is home to tech and occult shops, factories, warehouses, and a brothel. All adult characters are welcome to join in the union movement, gamble on illegal midnight horse races, experiment with unusual and dangerous technologies, and generally mock the snooty Townies. Miss Frost's students are *strictly prohibited* from crossing Dreadnought Road after dark!
 
 **SKY FORTRESS ALBION!** is an experimental facility hovering over the Township, home to a military contingent and the boffins who make things bubble, spark, and go boom. 
 
-At launch, we’re welcoming adult humanoid characters only, to ensure we fill out the Academy and Sootyside. In subsequent Phases, we hope to run plotlines introducing dollies and automatons, paranormal beings, and extraterrestrials – but we're not ready yet to make their inclusion a fun and meaningful event for the whole community. So please hold on to those character concepts!
+In subsequent Phases, we hope to run plotlines introducing dollies and automatons, paranormal beings, and extraterrestrials – but we're not ready yet to make their inclusion a fun and meaningful event for the whole community. So please hold on to those character concepts!
 
 As to Phase Two, all we’re saying now is, “I have served. I will be of service.” :)
