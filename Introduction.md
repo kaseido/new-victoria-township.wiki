@@ -77,13 +77,13 @@ We’re starting with three zones of roleplay:
 
  * SKY FORTRESS ALBION! 
 
-Miss Frost’s Academy encompasses students (young ladies 18-24), faculty, researchers, and staff (who may be of any age and background). We have a ballet school, art museum, library, observatory, botanical gardens, and Extraordinary Science facility, along with faculty housing and student boardinghouses. 
+**Miss Frost’s Academy** encompasses students (young ladies 18-24), faculty, researchers, and staff (who may be of any age and background). We have a ballet school, art museum, library, observatory, botanical gardens, and Extraordinary Science facility, along with faculty housing and student boardinghouses. 
 
 Much but not all of the Town Side of New Victoria Township is associated with the Academy, but it’s also got shops, cafes, gentlemen’s and ladies’ clubs, a hotel and grand ballroom – all desperately in need of staffing! 
 
-Sootyside is home to stables, pubs, tech and occult shops, factories, warehouses, and a brothel. All adult characters are welcome to join in the union movement, gamble on illegal midnight horse races, experiment with unusual and dangerous technologies, and generally mock the snooty Townies. Miss Frost's students are *strictly prohibited* from crossing Dreadnought Road after dark!
+**Sootyside **is home to stables, pubs, tech and occult shops, factories, warehouses, and a brothel. All adult characters are welcome to join in the union movement, gamble on illegal midnight horse races, experiment with unusual and dangerous technologies, and generally mock the snooty Townies. Miss Frost's students are *strictly prohibited* from crossing Dreadnought Road after dark!
 
-SKY FORTRESS ALBION! is an experimental facility hovering over the Township, home to a military contingent and the boffins who make things bubble, spark, and go boom. 
+**SKY FORTRESS ALBION!** is an experimental facility hovering over the Township, home to a military contingent and the boffins who make things bubble, spark, and go boom. 
 
 At launch, we’re welcoming adult human characters only, to ensure we fill out the Academy and Sootyside. In subsequent Phases, we’re hoping to include dollies and automatons, paranormal beings, and extraterrestrials – but we want to do so through participatory storylines for everybody, to make their inclusion an exciting event. So hold onto your vampire, fey, or High Martian characters for now – we have plans!
 
