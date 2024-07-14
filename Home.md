@@ -4,6 +4,7 @@
 ## [Player Expectations](https://github.com/kaseido/new-victoria-township/wiki/Player-Expectations)
 ## [For Our Non-Roleplay Guests](https://github.com/kaseido/new-victoria-township/wiki/For-Our-Non%E2%80%90Roleplay-Guests)
 ## [General Lore](https://github.com/kaseido/new-victoria-township/wiki/General-Lore)
+## [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
 
 
 # Drafts/Work In Progress
