@@ -11,7 +11,7 @@ Dreadnought Road separates the Township _proper_ from the workers' quarter. Whil
 
 Sootyside is a hotbed of lawlessness and revolutionary settlement. It is even rumored that their neighborhood pub is named after a legendary destroyer of honest gentlemen's property! Imagine! 
 
-However, the various enterprises there _are_ in need of labor, of both the horizontal and vertical sorts. Applications are available on the website and from the Job Board in the Orientation Building. 
+However, the various enterprises there _are_ in need of labor, of both the horizontal and vertical sorts. Applications are available on the website and from the Job Board in the Town Hall. 
 
 ## Magic
 
