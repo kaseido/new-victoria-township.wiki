@@ -2,7 +2,7 @@
 
 Applications for positions on the faculty and with the student body are available on the second floor of the Town Hall and on the website. 
 
-# [Student Handbook](https://github.com/kaseido/new-victoria-township/wiki/Student-Handbook)
+# Student Handbook and Course Catalog (link when final)
 
 # Facilities
 
