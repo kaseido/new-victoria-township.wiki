@@ -1,20 +1,12 @@
-# General Expectations
+
+
+
+
+
+
+
 
 ## Avatar Appearance
-
-To enter the sim, and to engage in roleplay, all avatars must be of humanoid appearance and size, and visibly over 18.  
-
-Students at the Frost Academy must present as femme/female in their public appearance.  
-
-## Dress
-
-Guests may join in open RP by wearing a free top hat and/or parasol provided in the Welcome Center. 
-
-For community members, dress is canon 1889 plus Steampunk: please, no fashions from before canon-1814 or past canon-1914.
-
-We have recommendations for a range of outfitters on the website and in the Orientation Building inworld. 
-
-We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public. 
 
 
 ## Behavior
@@ -41,7 +33,7 @@ Please do not make use of gestures, walkers, loud RLV gear, pregnancy bellies, o
 
 ## AFK Loitering
 
-Please do not loiter AFK in public. If you need to be AFK for more than a moment, please ensure you're tucked away somewhere so you don't break immersion or have people tripping over you. If you have been AFK for more than a bio break or equivalent, we may remove you from the sim. 
+
 
 ## In Private
 
@@ -64,6 +56,15 @@ Guests wishing to try their hand at RP may pick up a free top hat and/or parasol
 If you are not roleplaying, please do not interact in open chat with those who are. 
 
 
+## Dress
+
+Guests may join in open RP by wearing a free top hat and/or parasol provided in the Welcome Center. 
+
+For community members, dress is canon 1889 plus Steampunk: please, no fashions from before canon-1814 or past canon-1914.
+
+We have recommendations for a range of outfitters on the website and in the Orientation Building inworld. 
+
+We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public. 
 
 
 
@@ -153,3 +154,11 @@ GM-run events are application-only. Members of the community whose applications 
 We encourage roleplay on the Discord RP channels and its use for IC journals, letters home, and photography. 
 
 Please see our Linktree for our social media sites.  
+
+
+
+
+
+
+
+Students at the Frost Academy must present as femme/female in their public appearance.  
