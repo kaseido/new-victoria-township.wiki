@@ -1,6 +1,6 @@
 # Applications
 
-Applications for positions on the faculty and with the student body are available in the Orientation Building and on the website. 
+Applications for positions on the faculty and with the student body are available on the second floor of the Town Hall and on the website. 
 
 # [Student Handbook](https://github.com/kaseido/new-victoria-township/wiki/Student-Handbook)
 
