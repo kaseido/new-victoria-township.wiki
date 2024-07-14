@@ -68,10 +68,6 @@ HOWEVER, members of the community MUST disclose their alts in an entry on their 
 
 For application requirements, alts are of course treated as new characters. We do not grandfather *anybody* in, under any circumstances. 
 
-## GM-Run Events
-
-GM-run events are application-only. Members of the community whose applications have previously been accepted are welcome to submit only a short note detailing the desired nature of their participation in an event. 
-
 ## Enforcement
 
 The first concern of the Managers is the well-being of the community. We do not claim to be reasonable, moderate, or democratic in its defence: we freely swing the banhammer for willful violations of the rules. 
