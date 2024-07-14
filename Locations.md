@@ -1,4 +1,5 @@
 # [Sootyside](https://github.com/kaseido/new-victoria-township/wiki/General-Lore#sootyside)
+### Tesla Wireless Power
 ### G. Aeon, Private Detective
 ### The Dreadnought
 ### [Stables](https://github.com/kaseido/new-victoria-township/wiki/Stables)
