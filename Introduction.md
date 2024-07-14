@@ -64,11 +64,11 @@ Governor Grantham is largely occupied on SKY FORTRESS ALBION!, the Empire's full
 
 [We've got more](https://github.com/kaseido/new-victoria-township/wiki/General-Lore), but that's all you need to know to get started! If you have a character concept that’s plausible in our late Victorian/Steampunk world, you’re good. Limitations come from:
 
-•	our status as an Adult region
+* our status as an Adult region
 
-•	providing a consistent, immersive world to support roleplay
+* providing a consistent, immersive world to support roleplay
 
-•	things we don’t have the resources to properly support just yet
+* things we don’t have the resources to properly support just yet
 
 
 We’re starting with three zones of roleplay: 
