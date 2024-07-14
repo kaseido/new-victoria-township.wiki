@@ -66,6 +66,10 @@ For application requirements, alts are of course treated as new characters. We d
 
 GM-run events are application-only. Members of the community whose applications have previously been accepted are welcome to submit only a short note detailing the desired nature of their participation in an event. 
 
+## Enforcement
+
+The first concern of the Managers is the well-being of the community. We do not claim to be reasonable, moderate, or democratic in its defence: we freely swing the banhammer for violations of civility. 
+
 ## Media and Communications Channels
 
 We encourage roleplay on the Discord RP channels and its use for IC journals, letters home, and photography. 
