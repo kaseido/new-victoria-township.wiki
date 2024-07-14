@@ -1,5 +1,3 @@
-# The Fundamentals
-
 ## Avatar Appearance
 
 Avatars must be humanoid and visibly over 18. Students at the Frost Academy must present as femme/female, 18-24, in their public appearance. 
