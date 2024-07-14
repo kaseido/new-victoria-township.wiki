@@ -1,3 +1,9 @@
+# Mission
+
+The Frost Academy is dedicated to preparing young women for success in Victorian society: not just in marriage, but in every field now available to women. We offer programs in Extraordinary Science (“Mad” is just so judgmental!), arts, leadership, athletics, and more.
+
+We provide a rigorous curriculum of well-researched courses which require active student work and participation. Courses are held for one hour a week over four weeks, starting every month except December. Students may pursue certificates and degrees, but are also welcome to enroll in individual classes as they choose.
+
 # Applications
 
 Applications for positions on the faculty and with the student body are available on the second floor of the Town Hall and on the website. 
