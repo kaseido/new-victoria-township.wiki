@@ -32,9 +32,9 @@ The upstairs facilities in this building are used for calisthenics classes. The 
 
 The Museum has classrooms on the third floor for use by Art Appreciation courses. The Museum facilities are open to the public as well as to Academy students. 
 
-## The Library
+## Darnell Library
 
-The Library is open to the public as well as to Academy students. 
+Darnell Library is open to the public as well as to Academy students. 
 
 ## The Observatory
 
