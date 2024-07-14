@@ -8,7 +8,7 @@ Since sometimes more detail is warranted, here it is:
 
 * We are an Adult-rated community. All avatars and persons behind the keyboard must be over 18 years old. 
 * Please do not loiter AFK in public. If you need to be AFK for more than a moment, please ensure you're tucked away somewhere so you don't break immersion or have people tripping over you. If you have been AFK for more than a bio break or equivalent, we may remove you from the sim. 
-* Please refrain from loud or distracting audible "gestures." Applause for our performers is always welcome; spamming text chat and audio is not. 
+* Please refrain from distracting text or audible "gestures." Applause for our performers is always welcome; spamming text chat and audio is not. 
 * We probably will not have a Manager available to address issues in real time. If you need to contact a Manager, please use the notecard system on the sim, or, if you are on our Discord server, message the #support channel.
 * We will ban anyone engaging in or harassment, bullying, sexual harassment, or hate speech of any kind. We have zero tolerance for racism, homophobia, transphobia, sexism or any similar form of abusive or discriminatory language.
 
