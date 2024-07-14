@@ -14,7 +14,7 @@ Please be polite and well-mannered at all times. "But it's historically accurate
 
 Please do not discuss RL issues in open chat, other than in OOC venues such as the Dreadnought Club. Even there, discussion of public RL issues - the news, etc. - is not welcome. 
 
-Please do not make excessive, distracting, or immersion-breaking use of gestures, walkers, RLV gear, pregnancy bellies, or other items outputting to local chat.
+Please do not make excessive, distracting, or immersion-breaking use of gestures, pregnancy bellies, or other items outputting to local chat.
 
 
 ## Conversation
