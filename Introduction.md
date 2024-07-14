@@ -81,7 +81,7 @@ We’re starting with three zones of roleplay:
 
 Much but not all of the Town Side of New Victoria Township is associated with the Academy, but it’s also got shops, cafes, gentlemen’s and ladies’ clubs, a hotel and grand ballroom – all desperately in need of staffing! 
 
-**Sootyside**is home to stables, pubs, tech and occult shops, factories, warehouses, and a brothel. All adult characters are welcome to join in the union movement, gamble on illegal midnight horse races, experiment with unusual and dangerous technologies, and generally mock the snooty Townies. Miss Frost's students are *strictly prohibited* from crossing Dreadnought Road after dark!
+**Sootyside** is home to stables, pubs, tech and occult shops, factories, warehouses, and a brothel. All adult characters are welcome to join in the union movement, gamble on illegal midnight horse races, experiment with unusual and dangerous technologies, and generally mock the snooty Townies. Miss Frost's students are *strictly prohibited* from crossing Dreadnought Road after dark!
 
 **SKY FORTRESS ALBION!** is an experimental facility hovering over the Township, home to a military contingent and the boffins who make things bubble, spark, and go boom. 
 
