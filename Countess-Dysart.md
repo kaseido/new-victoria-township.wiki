@@ -1,4 +1,4 @@
-# Countess Henrietta Dysart
+# Constance Manners Westbury, Sixth Countess Dysart
 
 After her husband the Earl's unfortunate passing, his grieving widow could no longer bear the sight of the family estate. The founding of New Victoria Township struck her as an opportunity for a fresh start, inspiring her to sell her holdings to some upstart inventor or industrialist or other, and pack her bags for the colonies. 
 
