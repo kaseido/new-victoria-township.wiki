@@ -23,7 +23,7 @@
 
 ## 12. Briefly describe your character's appearance and personality
 
-## 13. What else is noteworthy about your character? 
+## 13. What else would you like us to know about your character? 
 
 ## 14. Please list any RP communities in SL that you have been affiliated with, and the characters you played
 
