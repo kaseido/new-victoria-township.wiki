@@ -19,10 +19,6 @@
 ## 7. What role do you see yourself taking on?
 (e.g., laborer, maid, bartender, soldier, etc)
 
-## 8. Are you thinking of renting a property?
-
-## 9. If you answered yes to Question 6, what property do you have in mind?
-
 ## 11. It is Fall 1889, and New Victoria Township, a British island colony, is welcoming its first residents. Where did you come from, and why did you leave everything behind to take a chance on a startup settlement halfway around the world?
 
 ## 12. Briefly describe your character's appearance and personality
