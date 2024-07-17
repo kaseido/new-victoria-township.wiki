@@ -46,7 +46,8 @@ Per above, the Managers do not involve themselves in disputes not involving viol
 
 ## In Private
 
-Private behavior stays private. 
+This is an adult community. If you *do* want to participate in adult behavior on the sim, please ensure that your interest and your limits are clearly stated in your profile Picks. Otherwise, everyone should assume that you do *not* consent, and not involve you in such behaviour. All explicit behaviour must be in private and in private chat only, not in public spaces or in general chat. Exceptions may be made for certain official RP events, with advance warning. 
+
 
 Similarly, we *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
 
