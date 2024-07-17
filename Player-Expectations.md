@@ -6,8 +6,6 @@ Required dress is canon 1889 plus Steampunk: please, no fashions from before can
 
 We have recommendations for a range of outfitters on the website and in the Town Hall inworld. 
 
-We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public.  
-
 ## Theme
 
 We are a Victorian Steampunk community. We run on the power of SCIENCE! as the Victorians understood it, in something very like the real world of 1889, but with more advanced and fanciful technology, running on principles familiar to the Victorians. This means, no contemporary technology and no magic: however, the Victorians had some very interesting beliefs in paganism, spiritualism, and so on that we do explore. 
