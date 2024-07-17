@@ -51,7 +51,7 @@ This is an adult-rated community, but we are not a sex community. Consent to par
 All explicit behaviour must be in private and in private chat only, not in public spaces or in general chat. Exceptions may be made for certain official RP events, with advance warning. 
 
 
-Similarly, we *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
+Also, we *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
 
 * Except you. Yes, you! You're awfully cute - may we buy you a drink? 
 
