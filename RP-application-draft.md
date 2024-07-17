@@ -8,9 +8,7 @@
 
 ## 2 .What do you go by in SL (your display name now, in most cases)
 
-## 3. Have you read and understood the lore document (linked)?
-
-## 4. What is the third sentence of the lore document? 
+## 3. To confirm that you read lore document (linked), please tell us what our community fashion is:
 
 ## 5. What is your proposed character name?
 
