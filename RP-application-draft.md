@@ -34,7 +34,7 @@
 NB: the Academy Instructor version replaces Q5 with "Here is a link to the Course Catalog. What courses could you see yourself teaching?"
 and adds Q16, "Do you have RL teaching or subject matter expertise: if yes, please describe generally, no specifics necessary"
 
-The Student version replaces Q5 with "Why does your character want to be a student at the Frost Academy?" and rephrases Q8 as "do you intend to live in the student boardinghouses?" Q9 is deleted. 
+The Student version replaces Q5 with "Why does your character want to be a student at the Frost Academy?" 
 
 
 
