@@ -44,7 +44,7 @@ If you need to bring an issue to the attention of the Managers, the best way to 
 Per above, the Managers do not involve themselves in disputes not involving violations of our rules or the Linden Lab TOS. 
 
 
-## In Private
+## Adult-rated Community
 
 This is an adult-rated community, but we are not a sex community. If you *do* want to participate in adult behavior on the sim, please ensure that your interest and your limits are clearly stated in your profile Picks. Otherwise, everyone should assume that you do *not* consent, and not involve you in such behaviour. All explicit behaviour must be in private and in private chat only, not in public spaces or in general chat. Exceptions may be made for certain official RP events, with advance warning. 
 
