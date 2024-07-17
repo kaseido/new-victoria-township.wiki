@@ -45,10 +45,8 @@ Characters may be from other times or parallel worlds (e.g., other fictional Vic
 Absolutely does not exist until established in The Quandry Chronicles, Book Three. 
 
 ## Fashion
-Canon 1889 plus Steampunk: nothing before canon-1814 or past canon-1914.
+Real-world 1889 plus Steampunk: nothing before 1814 or past 1914.
 
-We recognize current trends in Minoan-inspired steampunk attire. We are an adult-rated community, but the horses spook easily: use your discretion in baring your torso in public.
- 
 ## Fiction and Backstory Material
 
 We welcome you to draw on fiction set in the late Victorian era in imagining your characters (subject to our rules, of course): 
