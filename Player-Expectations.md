@@ -1,12 +1,12 @@
 ## Avatar Appearance
 
-Avatars must be humanoid and visibly over 18. Students at the Frost Academy must present as femme/female, 18-24, in their public appearance. 
+Avatars must be humanoid and visibly over 18.
 
 Required dress is real world 1889 and/or Steampunk: please, no fashions from before 1814 or past 1914.
 
 We have recommendations for a range of outfitters on the website and in the Town Hall inworld. 
 
-Also, we *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
+Students at the Frost Academy must present as femme/female, 18-24, in their public appearance. We *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
 
 * Except you. Yes, you! You're awfully cute - may we buy you a drink? 
 
