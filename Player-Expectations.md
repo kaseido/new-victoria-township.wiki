@@ -6,6 +6,11 @@ Required dress is real world 1889 and/or Steampunk: please, no fashions from bef
 
 We have recommendations for a range of outfitters on the website and in the Town Hall inworld. 
 
+Also, we *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
+
+* Except you. Yes, you! You're awfully cute - may we buy you a drink? 
+
+
 ## Theme
 
 We are a Victorian Steampunk community. We run on the power of SCIENCE! as the Victorians understood it, in something very like the real world of 1889, but with more advanced and fanciful technology, running on principles familiar to the Victorians. This means, no contemporary technology and no magic: however, the Victorians had some very interesting beliefs in paganism, spiritualism, and so on that we do explore. 
@@ -49,11 +54,6 @@ Per above, the Managers do not involve themselves in disputes not involving viol
 This is an adult-rated community, but we are not a sex community. Consent to participate in adult behaviour *must* be explicit in a profile Pick indicating your interest and limits. Do not ever proposition anyone on the sim who does not have a New Victoria Township consent statement in their Picks: this is an immediate banning offense. 
 
 All explicit behaviour must be in private and in private chat only, not in public spaces or in general chat. Exceptions may be made for certain official RP events, with advance warning. 
-
-
-Also, we *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
-
-* Except you. Yes, you! You're awfully cute - may we buy you a drink? 
 
 ## Combat
 
