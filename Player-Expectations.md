@@ -46,7 +46,9 @@ Per above, the Managers do not involve themselves in disputes not involving viol
 
 ## Adult-rated Community
 
-This is an adult-rated community, but we are not a sex community. If you *do* want to participate in adult behavior on the sim, please ensure that your interest and your limits are clearly stated in your profile Picks. Otherwise, everyone should assume that you do *not* consent, and not involve you in such behaviour. All explicit behaviour must be in private and in private chat only, not in public spaces or in general chat. Exceptions may be made for certain official RP events, with advance warning. 
+This is an adult-rated community, but we are not a sex community. Consent to participate in adult behaviour *must* be explicit in a profile Pick indicating your interest and limits. Do not ever proposition anyone on the sim who does not have a New Victoria Township consent statement in their Picks: this is an immediate banning offense. 
+
+All explicit behaviour must be in private and in private chat only, not in public spaces or in general chat. Exceptions may be made for certain official RP events, with advance warning. 
 
 
 Similarly, we *seriously* don't care what's in your pants*: those identifying as young ladies will be treated as such in all circumstances. 
