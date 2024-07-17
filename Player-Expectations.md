@@ -2,7 +2,7 @@
 
 Avatars must be humanoid and visibly over 18. Students at the Frost Academy must present as femme/female, 18-24, in their public appearance. 
 
-Required dress is canon 1889 plus Steampunk: please, no fashions from before canon-1814 or past canon-1914.
+Required dress is real world 1889 and/or Steampunk: please, no fashions from before 1814 or past 1914.
 
 We have recommendations for a range of outfitters on the website and in the Town Hall inworld. 
 
