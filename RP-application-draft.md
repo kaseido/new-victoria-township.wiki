@@ -25,7 +25,7 @@
 
 ## 13. What else would you like us to know about your character? 
 
-## 14. Please list any RP communities in SL that you have been affiliated with, and the characters you played
+## 14. If you have been part of any RP communities in SL before, please tell us which ones, and what characters you played
 
 ## 15. Please describe any non-SL RP experience you might have (tabletop RPGs, RP in MMOs, LARP, improv theater)
 
