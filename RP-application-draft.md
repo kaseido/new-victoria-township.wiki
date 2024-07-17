@@ -27,7 +27,9 @@
 
 ## 11. If you have been part of any RP communities in SL before, please tell us which ones, and what characters you played
 
-## 12. If you have had any non-SL RP experience, please describe it (tabletop RPGs, RP in MMOs, LARP, improv theater)
+## 12. If you have had any non-SL RP experience, please describe it 
+
+(tabletop RPGs, RP in MMOs, LARP, improv theater)
 
 ***
 
