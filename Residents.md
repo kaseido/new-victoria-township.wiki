@@ -1,6 +1,6 @@
 ### [G. Aeon](https://github.com/kaseido/new-victoria-township/wiki/G-Aeon)
 ### Aviv Shepard
-### Hannah Feaversham
+### [Hannah Feaversham](https://github.com/kaseido/new-victoria-township/wiki/Hannah-Feaverssham)
 ### [Ada Tyrell](https://github.com/kaseido/new-victoria-township/wiki/Ada-Tyrell)
 ### [Vivienne Ravenwood](https://github.com/kaseido/new-victoria-township/wiki/Vivienne-Ravenwood)
 ### [Countess Dysart](https://github.com/kaseido/new-victoria-township/wiki/Countess-Dysart)
