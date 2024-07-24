@@ -2,6 +2,8 @@
 
 * uniform: purchase from Zan's at (5) Dreadnought Road
 
+* gloves: Zan's has some very nice options; any solid white glove not extending much past the wrist will do (no opera gloves!)
+
 * shoes: we recommend [Cog & Fleur's SARA Short Boots in Plain Black Leather](https://marketplace.secondlife.com/p/CF-SARA-Short-Boots-Plain-Black-Leather/25911337)
 
 * updo (essential!): [TRUTH Poetry](https://marketplace.secondlife.com/p/TRUTH-Poetry-DEMO/20805793) is a classic; they also have a few other good updos, including [Felicity](https://marketplace.secondlife.com/p/TRUTH-HAIR-Felicity-Mesh-Hair-DEMO/5344826)
