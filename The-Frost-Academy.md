@@ -38,13 +38,15 @@ The Museum has classrooms on the third floor for use by Art Appreciation courses
 
 Darnell Library is open to the public as well as to Academy students. 
 
-## The Observatory
+## The Shostakovich Science Building
 
-The Observatory is home to many of Professor Quandrii's courses, and is used for her own astronomical research. 
+The Shostakovich Science Building includes several Extraordinary Science classrooms, Professor Quandrii's office, and is used for her own astronomical research. 
 
-## The Extraordinary Science Building and Speedwell Botanical Library
+## The Essex Research Institute 
 
-Most classes in Extraordinary Science are offered here. Extraordinary Scientists conduct their research in the lower levels; enter at your own risk. And by the Elder Gods, DO NOT LET ANYTHING ESCAPE!
+Certain classes in Extraordinary Science are offered in the Institute. Extraordinary Scientists conduct their research in the lower levels; enter at your own risk. And by the Elder Gods, DO NOT LET ANYTHING ESCAPE!
+
+## The Speedwell Botanical Library
 
 The Speedwell Botanical Library is the location for field trips for classes in the botanical sciences, and a source of raw materials for pharmaceuticals used by the Extraordinary Scientists. 
 
