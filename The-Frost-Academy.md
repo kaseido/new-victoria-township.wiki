@@ -57,14 +57,6 @@ The Speedwell Botanical Library is the location for field trips for classes in t
 
 The Ladylike Arts
 
-The Intelligencer Arts
-
-### Professor Grace Aeon
-
-Leadership for Ladies
-
-The Public Woman
-
 ### [Professor Cassiopeia Quandry](https://github.com/kaseido/new-victoria-township/wiki/Cassiopeia-Quandry)
 
 Egyptology
@@ -72,6 +64,10 @@ Egyptology
 The Victorian Cosmos
 
 Adventuring
+
+### Miss Jedburgh A. Dagger
+
+The Intelligencer Arts
 
 ### [Maj. (Ret'd) The Honourable E.V.L. Mainwaring](https://github.com/kaseido/new-victoria-township/wiki/EVL-Mainwaring)
 
