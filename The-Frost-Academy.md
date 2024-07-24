@@ -99,7 +99,7 @@ British India
 
 Victorian Adventure Fiction
 
-### Miss Hannah Feaversham
+### [Miss Hannah Feaversham](https://github.com/kaseido/new-victoria-township/wiki/Hannah-Feaversham)
 
 Fashion
 
