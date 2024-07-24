@@ -40,7 +40,7 @@ Darnell Library is open to the public as well as to Academy students.
 
 ## The Shostakovich Science Building
 
-The Shostakovich Science Building includes several Extraordinary Science classrooms, Professor Quandrii's office, and is used for her own astronomical research. 
+The Shostakovich Science Building includes several Extraordinary Science classrooms, Professor Quandry's office, and is used for her own astronomical research. 
 
 ## The Essex Research Institute 
 
