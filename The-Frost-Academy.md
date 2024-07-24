@@ -10,6 +10,8 @@ Applications for positions on the faculty and with the student body are availabl
 
 # Student Handbook and Course Catalog (link when final)
 
+# [Student Supplies](https://github.com/kaseido/new-victoria-township/wiki/Student-Supplies)
+
 # Facilities
 
 ## The Academy Building
