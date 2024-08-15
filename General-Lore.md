@@ -71,7 +71,7 @@ For visual reference, we recommend
  - Lady Mechanica comics
  - Age of Innocence (bustle heaven, and an archery scene we've modeled Stalky Field after)
 
-There's lots of period costume drama out there: just beware, we're post-crinoline (no giant hoop skirts)
+There's lots of period costume drama out there: just beware, we're *70 years* after Bridgerton, and also post-crinoline (no giant hoop skirts)
 
 
 We have also drawn on:
