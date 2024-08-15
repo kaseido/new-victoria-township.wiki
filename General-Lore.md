@@ -25,7 +25,7 @@ The British Empire's established religion is The Church of the Elder Gods: a tem
 
 Technology is more advanced than in canon-1889: feel free to draw on anything up through dieselpunk, but not beyond: no atomic power, spaceships, electronic computers, cell phones, etc. 
 
-Mechanical laborers - of the industrial, domestic, and intimate sorts - are commonplace, thanks to the Geo. Mersey's Marvelous Mechanicals factory and retail outlet. 
+Mechanical laborers - of the industrial, domestic, and intimate sorts - are soon to be introduced, thanks to the Mersey's Marvelous Mechanicals factory and retail outlet, coming soon!
 
 Steam-powered prosthetics are often seen, though replacement of healthy body parts with mechanicals is considered distasteful and ungods-ly. 
 
