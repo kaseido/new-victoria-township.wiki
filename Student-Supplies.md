@@ -2,7 +2,7 @@
 
 * uniform: purchase from Zan's at (5) Dreadnought Road
 
-* gloves: Zan's has some very nice options; any solid white glove not extending much past the wrist will do (no opera gloves!)
+* gloves: While not strictly period appropriate, we like the versatility of[the Grasshopper St. Lamarr Gloves](https://marketplace.secondlife.com/p/Grasshopper-St-Lamarr-Gloves-DEMO/25141019) any solid white glove not extending much past the wrist will do (no opera gloves!)
 
 * shoes: we recommend [Cog & Fleur's SARA Short Boots in Plain Black Leather](https://marketplace.secondlife.com/p/CF-SARA-Short-Boots-Plain-Black-Leather/25911337)
 
