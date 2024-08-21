@@ -5,7 +5,6 @@
 ## [For Our Non-Roleplay Guests](https://github.com/kaseido/new-victoria-township/wiki/For-Our-Non%E2%80%90Roleplay-Guests)
 ## [General Lore](https://github.com/kaseido/new-victoria-township/wiki/General-Lore)
 ## [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
-## [RP Application Draft](https://github.com/kaseido/new-victoria-township/wiki/RP-application-draft)
 
 
 # Drafts/Work In Progress
