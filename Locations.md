@@ -5,8 +5,9 @@
 ### The Crimson Alcove
 ### [Aviv's shop]
 ### Tyrell's Technological Treasures
-### Geo. Mersey's Marvelous Mechanicals - Factory
+### Pritchard Fine Fabrics - Factory
 ### The Lady Ludd Pub
+### The Iron Works Gallery
 
 # Township
 ### [The Frost Academy](https://github.com/kaseido/new-victoria-township/wiki/The-Frost-Academy)
@@ -15,8 +16,12 @@
 ### [The Curiosity Club](https://github.com/kaseido/new-victoria-township/wiki/The-Curiosity-Club)
 ### Enoch's Hammer Brewpub
 ### Ravenwood Inn
-### Geo. Mersey's Marvelous Mechanicals - Shop
 ### Parasol Park
+### Darnell Library
+### Rasere Grand Ballroom
+### The Essex-Moreau Institute
+### Orlova School of Ballet
+### Zan's
 
 # Stalky Field
 
