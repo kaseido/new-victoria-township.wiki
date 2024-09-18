@@ -1,0 +1,7 @@
+Dr Essex is following in the footsteps of her esteemed parents, [Dr Nathaniel Essex](https://marvel.fandom.com/wiki/Nathaniel_Essex_(Original)_(Earth-616)) and [Rebecca Essex](https://marvel.fandom.com/wiki/Rebecca_Essex_(Earth-616)). Like her father, her work focuses on the control and acceleration of human evolution, but with a greater interest in exploring the paranormal and other realms of existence. 
+
+Upon obtaining her medical degree from the University of Ingolstadt, she returned to London to establish a laboratory in partnership with another young scholar of human mutation, Dr Alphonse Moreau. Unfortunately, circumstances, including the escape of various human/animal hybrids, forced them to relocate from city to city. 
+
+However, the founding of New Victoria Township provided an opportunity - a British colony free of many of the restrictions on inquiry and invention which shackle Europe, and coincidentally located quite near to Moreau's island research site. 
+
+Dr Essex looks forward to collaborating with other like-minded individuals on the advancement of learning and the maximizing of human potential. She is also hoping to lecture in public and teach at the Academy, to train the next generation.
