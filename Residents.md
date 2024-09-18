@@ -11,3 +11,4 @@
 ### [Lady Mikawa Tatsu](https://github.com/kaseido/new-victoria-township/wiki/Lady-Tatsu)
 ### [Governor Sir Clarence Edward Grantham, KCB](https://github.com/kaseido/new-victoria-township/wiki/Governor-Grantham)
 ### [Anjali Prashant](https://github.com/kaseido/new-victoria-township/wiki/Anjali-Prashant-(Pritchard))
+### [Dr Fausta Essex](https://github.com/kaseido/new-victoria-township/wiki/Dr-Fausta-Essex)
