@@ -16,5 +16,4 @@ From her father she also learned the importance of modernizing, and the dream of
 Much as she respects the Church of the Elder Gods, she is grateful to Miss Frost for providing a secular environment free of discrimination against her Hindu beliefs._
 
 _Miss Prasant is a proud subject of the Empire, and is dedicated to the prosperity and development of the British Raj. She looks forward to applying her education to the betterment of India, first through engineering and later, naturally, through political leadership.
-She will often be found on the fencing piste, wielding the jeweled rapier she received from her father on the occasion of her eighteenth birthday. 
-_
+She will often be found on the fencing piste, wielding the jeweled rapier she received from her father on the occasion of her eighteenth birthday._
